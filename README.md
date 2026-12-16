@@ -2,8 +2,8 @@
 
 🔗 Site en ligne : https://ladji.netlify.app
 
-> Ingénieur DevOps / Cloud en formation, MSc Pro Cloud à **Epitech Paris**.
-> À la recherche d'une **alternance de 3 ans à partir de janvier 2027** (4 semaines en entreprise / 2 semaines à l'école).
+> Alternant ingénieur Cloud / DevOps, MSc Cloud à **Epitech Paris**.
+> À la recherche d'une **alternance de 33 mois à partir de janvier 2027** (4 semaines en entreprise / 2 semaines à l'école).
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
