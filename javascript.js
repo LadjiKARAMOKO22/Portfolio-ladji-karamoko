@@ -46,7 +46,7 @@ burger.addEventListener('click', () => {
 // ===================== EFFET DE FRAPPE =====================
 (function () {
   const el = document.getElementById('tw');
-  const words = ['kubectl apply -f portfolio.yaml', 'docker compose up -d', 'ansible-playbook deploy.yml', 'git push origin main', 'nmap -sV cible.local'];
+  const words = ['kubectl apply -f portfolio.yaml', 'docker compose up -d', 'ansible-playbook deploy.yml', 'terraform apply', 'git push origin main', 'nmap -sV cible.local'];
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = words[0]; return; }
   let w = 0, i = 0, del = false;
   (function tick() {
