@@ -25,6 +25,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .nav-in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;background:rgba(27,27,27,.92);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:0 0 28px 28px;padding:14px 28px}
 .nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
 .nav ul.r{justify-content:flex-end}
+.nav-r{display:flex;align-items:center;justify-content:flex-end;gap:20px}
+/* bouton FR / EN */
+.lang-btn{display:inline-flex;padding:3px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer;flex:none}
+.lang-btn span{font:600 11px/1 var(--f-body);letter-spacing:.06em;color:var(--muted);padding:7px 9px;border-radius:999px;transition:background .2s,color .2s}
+.lang-btn:hover{border-color:var(--orange)}
+.lang-btn[data-current="fr"] [data-lang="fr"],.lang-btn[data-current="en"] [data-lang="en"]{background:var(--orange);color:var(--fg)}
 .nav a.l{font:600 12px/1 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--fg);text-decoration:none;white-space:nowrap;transition:color .15s}
 .nav a.l:hover,.nav a.l.on{color:var(--orange)}
 .logo{font:900 30px/1 var(--f-display);color:var(--fg);text-decoration:none;letter-spacing:-.04em;display:flex;align-items:baseline}
@@ -41,7 +47,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .mnav a{display:block;padding:13px 16px;border-radius:12px;color:var(--fg);text-decoration:none;font:600 14px/1 var(--f-body)}
 .mnav a:hover,.mnav a.on{background:rgba(242,139,12,.12);color:var(--orange)}
 @keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
-@media (max-width:820px){.nav-in{grid-template-columns:auto auto;justify-content:space-between;border-radius:0 0 22px 22px;padding:10px 12px 10px 18px}.nav ul{display:none}.burger{display:block}}
+@media (max-width:820px){.nav-in{grid-template-columns:auto auto;justify-content:space-between;border-radius:0 0 22px 22px;padding:10px 12px 10px 18px}.nav ul{display:none}.burger{display:block}.nav-r{gap:10px}}
 @media (min-width:821px){.mnav{display:none!important}}
 
 

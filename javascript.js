@@ -88,18 +88,20 @@ const WEB3FORMS_KEY = '508d3493-20b9-4aa2-b926-1ba3b3157465';
 (function () {
   const f = document.getElementById('contact-form');
   const st = document.getElementById('form-status');
+  // changement de langue : on efface l'ancien message pour ne pas mélanger FR et EN
+  document.addEventListener('langchange', () => { st.textContent = ''; st.className = ''; });
   f.addEventListener('submit', e => {
     e.preventDefault();
     st.className = '';
     const name = f.nom.value.trim(), mail = f.email.value.trim(), msg = f.message.value.trim();
     if (!name || !msg || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) {
       st.className = 'err';
-      st.textContent = 'Renseignez votre nom, un email valide et un message.';
+      st.textContent = i18n.t('form.invalid');
       return;
     }
     // champ piège rempli = robot : on fait semblant que tout s'est bien passé
-    if (f['bot-field'].value) { st.className = 'ok'; st.textContent = 'Merci ! Votre message a bien été envoyé.'; f.reset(); return; }
-    st.textContent = 'Envoi en cours…';
+    if (f['bot-field'].value) { st.className = 'ok'; st.textContent = i18n.t('form.ok'); f.reset(); return; }
+    st.textContent = i18n.t('form.sending');
     fetch('https://api.web3forms.com/submit', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
@@ -107,11 +109,11 @@ const WEB3FORMS_KEY = '508d3493-20b9-4aa2-b926-1ba3b3157465';
         access_key: WEB3FORMS_KEY,
         subject: 'Nouveau message depuis le portfolio',
         from_name: 'Portfolio Ladji Karamoko',
-        name, email: mail, message: msg
+        name, email: mail, message: msg, langue: i18n.lang
       })
     })
       .then(r => r.json())
-      .then(res => { if (!res.success) throw res.message; st.className = 'ok'; st.textContent = 'Merci ! Votre message a bien été envoyé.'; f.reset(); })
-      .catch(err => { console.error('Envoi du formulaire échoué :', err); st.className = 'err'; st.textContent = "L'envoi a échoué. Écrivez-moi à ladji.karamoko@epitech.eu."; });
+      .then(res => { if (!res.success) throw res.message; st.className = 'ok'; st.textContent = i18n.t('form.ok'); f.reset(); })
+      .catch(err => { console.error('Envoi du formulaire échoué :', err); st.className = 'err'; st.textContent = i18n.t('form.fail'); });
   });
 })();

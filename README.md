@@ -53,6 +53,7 @@ Aucun framework ni étape de build : le site fonctionne tel quel.
 ├── index.html               # Structure et contenu de toutes les pages
 ├── style.css                # Thème, mise en page, animations, responsive
 ├── javascript.js            # Navigation, menu mobile, effet de frappe, onglets, filtres, formulaire
+├── i18n.js                  # Traduction FR / EN (bouton dans la barre de navigation, lien ?lang=en)
 └── README.md
 ```
 
@@ -72,11 +73,11 @@ Configuration du double push (une seule fois) :
 
 ```bash
 git remote set-url --add --push origin git@github.com:EpitechMscProPromo2029/T-ENT-500-PAR-5-1-portfolio-21.git
-git remote set-url --add --push origin git@github.com:karmokolassina22/Portfolio-ladji-karamoko.git
+git remote set-url --add --push origin git@github.com:LadjiKARAMOKO22/Portfolio-ladji-karamoko.git
 git remote -v   # doit afficher les deux adresses en (push)
 ```
 
-Réglages Netlify (**Deploy settings → Repository**) : dépôt `karmokolassina22/Portfolio-ladji-karamoko`, branche `main`, build command vide, publish directory `.`.
+Réglages Netlify (**Deploy settings → Repository**) : dépôt `LadjiKARAMOKO22/Portfolio-ladji-karamoko`, branche `main`, build command vide, publish directory `.`.
 
 Le suivi des déploiements se fait dans l'onglet **Deploys** du site sur Netlify.
 
@@ -97,7 +98,7 @@ Le formulaire est envoyé par [Web3Forms](https://web3forms.com) directement dep
 
 - **Email :** ladji.karamoko@epitech.eu
 - **LinkedIn :** [Ladji Karamoko](https://www.linkedin.com/in/ladjikaramokoa30532319)
-- **GitHub :** [karmokolassina22](https://github.com/karmokolassina22)
+- **GitHub :** [LadjiKARAMOKO22](https://github.com/LadjiKARAMOKO22)
 - **Localisation :** Aubervilliers (93300), Île-de-France
 
 ---
