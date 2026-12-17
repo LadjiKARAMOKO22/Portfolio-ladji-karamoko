@@ -171,6 +171,9 @@ h1 .o{color:var(--orange)}
 .marquee.rev .marquee-track{animation-direction:reverse}
 .marquee:hover .marquee-track{animation-play-state:paused}
 .marquee .pill{white-space:nowrap}
+.pill img{width:20px;height:20px;object-fit:contain;flex:none}
+.pill img.inv{filter:invert(1)}
+.pill img.lift{filter:brightness(1.9)}
 @keyframes scrollx{to{transform:translateX(calc(-50% - 5px))}}
 @media (prefers-reduced-motion: reduce){.marquee{-webkit-mask-image:none;mask-image:none}.marquee-track{width:auto;flex-wrap:wrap;justify-content:center}.marquee-track [aria-hidden="true"]{display:none}}
 

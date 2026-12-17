@@ -190,12 +190,7 @@ const EN = {
   'form.send': 'Send',
 
   // pied de page
-  'footer.rights': '© 2026 Ladji Karamoko — All rights reserved.',
-  'footer.credits': `
-      Credits: fonts <a href="https://fonts.google.com" target="_blank" rel="noopener">Google Fonts</a> (OFL) ·
-      icons <a href="https://fontawesome.com" target="_blank" rel="noopener">Font Awesome</a> (CC BY 4.0) ·
-      design inspired by Félix-Gautier Akoto Yao's portfolio
-    `
+  'footer.rights': '© 2026 Ladji Karamoko — All rights reserved.'
 };
 
 // Messages affichés par javascript.js (formulaire), dans les deux langues
