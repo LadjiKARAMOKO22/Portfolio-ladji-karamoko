@@ -71,33 +71,6 @@ const PROJECTS = [
     link: 'https://github.com/LadjiKARAMOKO22/T-DOP-603-orchestration-kubernetes'
   },
   {
-    slug: 'audit-securite-linux',
-    cat: 'secu', source: 'epitech',
-    icon: 'fa-solid fa-user-secret', c1: '#7B2FF7', c2: '#4b1aa3',
-    image: 'image/projets/securite-methodologie.webp',
-    focus: 'left center',
-    gallery: ['image/projets/securite-methodologie.webp', 'image/projets/securite-vulnerabilites.webp', 'image/projets/securite-remediation.webp'],
-    date: { fr: 'Août 2026 · 2 semaines', en: 'Aug. 2026 · 2 weeks' },
-    title: { fr: 'Audit de sécurité offensive sur Linux', en: 'Offensive security audit on Linux' },
-    excerpt: {
-      fr: "Test d'intrusion sur des machines Linux (Boot2Root) : 7 challenges résolus, 12 failles analysées avec leur référence CWE et une remédiation.",
-      en: 'Penetration testing on Linux machines (Boot2Root): 7 challenges solved, 12 vulnerabilities analyzed with their CWE reference and a fix.'
-    },
-    intro: {
-      fr: "Projet Epitech de deux semaines : se placer du côté de l'attaquant, dans un environnement d'entraînement encadré, pour trouver et exploiter les failles de machines Linux, puis rédiger un rapport par machine.",
-      en: "Two-week Epitech project: take the attacker's side, in a supervised training environment, to find and exploit the weaknesses of Linux machines, then write a report for each one."
-    },
-    sections: [
-      { h: { fr: 'Ce que j’ai fait', en: 'What I did' }, bullets: {
-        fr: ['7 challenges Boot2Root résolus depuis Exegol, du premier accès jusqu’à l’accès root', 'Reconnaissance et énumération : Nmap, ffuf, gobuster, smbclient', 'Exploitation : injection de commande et de code, upload menant à une exécution de code, dossier .git exposé, secrets laissés en clair', 'Élévation de privilèges : partage Samba ouvert en écriture puis script cron exécuté en root', 'Un rapport par machine : vulnérabilité, référence CWE / OWASP, impact et remédiation'],
-        en: ['Solved 7 Boot2Root challenges from Exegol, from initial access to root', 'Reconnaissance and enumeration: Nmap, ffuf, gobuster, smbclient', 'Exploitation: command and code injection, file upload leading to code execution, exposed .git folder, secrets left in clear text', 'Privilege escalation: writable Samba share, then a cron script run as root', 'One report per machine: vulnerability, CWE / OWASP reference, impact and fix'] } },
-      { h: { fr: 'Ce que j’ai appris', en: 'What I learned' }, text: {
-        fr: "La plupart des failles venaient de mauvaises configurations, pas d’exploits complexes : un secret oublié, une permission trop large. C’est ce que je surveille désormais quand j’automatise une infrastructure.",
-        en: 'Most weaknesses came from misconfigurations rather than complex exploits: a forgotten secret, an overly broad permission. That is what I now watch for when automating infrastructure.' } }
-    ],
-    skills: ['Linux', 'Exegol', 'Nmap', 'ffuf', 'Pentest', 'CWE / OWASP']
-  },
-  {
     slug: 'stage-devops',
     cat: 'cloud', source: 'entreprise',
     icon: 'fa-brands fa-gitlab', c1: '#E24329', c2: '#8f2a19',
@@ -387,7 +360,7 @@ const Projects = (function () {
     const t = ui();
     filterSrc.innerHTML = ['all', 'epitech', 'entreprise', 'perso'].map(v =>
       `<button type="button" class="filter f-${v}${source === v ? ' on' : ''}" aria-pressed="${source === v}" data-source="${v}">${esc(v === 'all' ? t.all : t.sources[v])}</button>`).join('');
-    filterCat.innerHTML = ['all', 'cloud', 'secu', 'web', 'soft'].map(v =>
+    filterCat.innerHTML = ['all', 'cloud', 'web', 'soft'].map(v =>
       `<button type="button" class="filter sm${cat === v ? ' on' : ''}" aria-pressed="${cat === v}" data-cat="${v}">${esc(t.cats[v])}</button>`).join('');
   }
 
