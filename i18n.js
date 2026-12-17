@@ -135,7 +135,7 @@ const EN = {
                 <li>Improve my technical English (currently A2)</li>
               `,
   'tools.title': 'My <span class="o">Skills</span>',
-  'tools.lead': 'The tools I use every day in DevOps, cloud and networking.',
+  'tools.lead': 'The technologies I have used in my projects: cloud, DevOps, development and databases.',
 
   // compétences
   'skills.title': 'My technical <span class="o">Universe</span>',

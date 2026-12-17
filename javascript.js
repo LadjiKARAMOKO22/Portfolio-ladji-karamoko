@@ -118,3 +118,13 @@ const WEB3FORMS_KEY = '508d3493-20b9-4aa2-b926-1ba3b3157465';
       .catch(err => { console.error('Envoi du formulaire échoué :', err); st.className = 'err'; st.textContent = i18n.t('form.fail'); });
   });
 })();
+
+// ===================== BANDEAU DES TECHNOLOGIES =====================
+// Duplique les pastilles de chaque bandeau pour un défilement en boucle sans coupure.
+document.querySelectorAll('.marquee-track').forEach(track => {
+  [...track.children].forEach(pill => {
+    const copy = pill.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    track.appendChild(copy);
+  });
+});
