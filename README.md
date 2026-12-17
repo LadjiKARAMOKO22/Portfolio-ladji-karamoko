@@ -49,7 +49,8 @@ Aucun framework ni étape de build : le site fonctionne tel quel.
 ```
 ├── image/
 │   └── ladji.jpeg           # Photo de profil
-├── CV LADJI_KARAMOKO.pdf    # CV téléchargeable depuis le site
+├── CV LADJI_KARAMOKO.pdf    # CV en français (bouton « Mon CV »)
+├── CV_LADJI_KARAMOKO_EN.pdf # CV en anglais (bouton « My resume », site en anglais)
 ├── index.html               # Structure et contenu de toutes les pages
 ├── style.css                # Thème, mise en page, animations, responsive
 ├── javascript.js            # Navigation, menu mobile, effet de frappe, onglets, filtres, formulaire

@@ -22,6 +22,7 @@ const EN = {
   'home.months': '33 months',
   'home.from': 'work-study program<br>from January 2027',
   'cta.cv': 'My resume ↗',
+  'cta.cv.href': 'CV_LADJI_KARAMOKO_EN.pdf',
   'cta.hire': 'Hire me',
 
   // qui suis-je
