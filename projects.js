@@ -112,7 +112,12 @@ const PROJECTS = [
       'image/projets/jobboard-accueil.webp',
       'image/projets/jobboard-offres.webp',
       'image/projets/jobboard-detail-offre.webp',
-      'image/projets/jobboard-espace-recruteur.webp'
+      'image/projets/jobboard-inscription.webp',
+      'image/projets/jobboard-connexion.webp',
+      'image/projets/jobboard-candidature.webp',
+      'image/projets/jobboard-mes-candidatures.webp',
+      'image/projets/jobboard-espace-recruteur.webp',
+      'image/projets/jobboard-admin-candidats.webp'
     ],
     date: { fr: 'Nov. 2025 · 1 mois', en: 'Nov. 2025 · 1 month' },
     title: { fr: 'Plateforme d’offres d’emploi', en: 'Job board platform' },

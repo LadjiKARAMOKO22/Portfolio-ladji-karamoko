@@ -226,6 +226,7 @@ h1 .o{color:var(--orange)}
 /* ---------- page de détail d'une réalisation ---------- */
 .pd-back{display:inline-flex;gap:8px;margin-bottom:20px;font:700 13px/1 var(--f-body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .2s}
 .pd-back:hover{color:var(--orange)}
+.pd-main{min-width:0}
 .pd-grid{display:grid;grid-template-columns:1.7fr 1fr;gap:clamp(24px,4vw,48px);align-items:start}
 .pd-hero{height:min(380px,42vh);border-radius:24px;overflow:hidden;display:grid;place-items:center;margin-bottom:16px}
 .pd-hero.is-icon{font-size:110px}
