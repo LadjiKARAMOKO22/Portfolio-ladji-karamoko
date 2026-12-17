@@ -12,9 +12,9 @@ const PROJECTS = [
     slug: 'kubernetes-gke',
     cat: 'cloud', source: 'epitech',
     icon: 'fa-solid fa-dharmachakra', c1: '#326CE5', c2: '#1b3f8f',
-    image: 'image/projets/kubernetes-architecture.webp',
+    image: 'image/projets/kubernetes-kubectl.webp',
     focus: 'left top',
-    gallery: ['image/projets/kubernetes-architecture.webp', 'image/projets/kubernetes-manifest.webp'],
+    gallery: ['image/projets/kubernetes-kubectl.webp', 'image/projets/kubernetes-vote.webp', 'image/projets/kubernetes-resultats.webp', 'image/projets/kubernetes-traefik-routes.webp', 'image/projets/kubernetes-traefik-dashboard.webp', 'image/projets/kubernetes-cadvisor.webp', 'image/projets/kubernetes-architecture.webp', 'image/projets/kubernetes-manifest.webp'],
     date: { fr: 'Juin 2026 · 2 semaines · binôme', en: 'June 2026 · 2 weeks · pair project' },
     title: { fr: 'Orchestration de conteneurs sur Kubernetes', en: 'Container orchestration on Kubernetes' },
     excerpt: {
