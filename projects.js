@@ -12,25 +12,32 @@ const PROJECTS = [
     slug: 'kubernetes-gke',
     cat: 'cloud', source: 'epitech',
     icon: 'fa-solid fa-dharmachakra', c1: '#326CE5', c2: '#1b3f8f',
-    date: { fr: 'Juin 2026 · 2 semaines', en: 'June 2026 · 2 weeks' },
+    image: 'image/projets/kubernetes-architecture.webp',
+    focus: 'left top',
+    gallery: ['image/projets/kubernetes-architecture.webp', 'image/projets/kubernetes-manifest.webp'],
+    date: { fr: 'Juin 2026 · 2 semaines · binôme', en: 'June 2026 · 2 weeks · pair project' },
     title: { fr: 'Orchestration de conteneurs sur Kubernetes', en: 'Container orchestration on Kubernetes' },
     excerpt: {
-      fr: "Déploiement d'une application multi-services (5 services) sur un cluster Kubernetes multi-nœuds managé (GKE), avec routage et supervision.",
-      en: 'Deployment of a multi-service application (5 services) on a managed multi-node Kubernetes cluster (GKE), with routing and monitoring.'
+      fr: "Déploiement d'une application de vote en 5 services sur un cluster Kubernetes de 2 nœuds (GKE), exposée par Traefik et supervisée par cAdvisor.",
+      en: 'Deployment of a 5-service voting application on a 2-node Kubernetes cluster (GKE), exposed through Traefik and monitored with cAdvisor.'
     },
     intro: {
-      fr: "Projet Epitech de deux semaines : déployer et exposer une application composée de cinq services sur un cluster Kubernetes managé dans Google Cloud.",
-      en: 'Two-week Epitech project: deploy and expose an application made of five services on a managed Kubernetes cluster in Google Cloud.'
+      fr: "Projet Epitech de deux semaines en binôme : déployer sur Google Kubernetes Engine une application de vote (interface de vote, file Redis, worker, base PostgreSQL, page de résultats), uniquement avec des manifests Kubernetes appliqués par kubectl.",
+      en: 'Two-week Epitech pair project: deploy a voting application (voting UI, Redis queue, worker, PostgreSQL database, results page) on Google Kubernetes Engine, using only Kubernetes manifests applied with kubectl.'
     },
     sections: [
-      { h: { fr: 'Ce que j’ai fait', en: 'What I did' }, bullets: {
-        fr: ['Déploiement des 5 services sur un cluster Kubernetes multi-nœuds (GKE)', 'Routage et gestion des flux entrants avec Traefik', 'Supervision des conteneurs avec cAdvisor'],
-        en: ['Deployed the 5 services on a multi-node Kubernetes cluster (GKE)', 'Ingress routing and traffic management with Traefik', 'Container monitoring with cAdvisor'] } },
+      { h: { fr: 'Ma contribution', en: 'My contribution' }, bullets: {
+        fr: ['Écriture de 9 des 19 manifests du projet', 'Base PostgreSQL : Deployment, ConfigMap et Secret, avec un volume persistant', 'Interface de vote : Deployment à 2 répliques et Service', 'Service Redis et Ingress de la page de résultats', 'Droits de Traefik (RBAC : ServiceAccount, ClusterRole, IngressClass)', 'Supervision : DaemonSet cAdvisor sur chaque nœud'],
+        en: ['Wrote 9 of the project’s 19 manifests', 'PostgreSQL database: Deployment, ConfigMap and Secret, with a persistent volume', 'Voting UI: 2-replica Deployment and Service', 'Redis Service and the results page Ingress', 'Traefik permissions (RBAC: ServiceAccount, ClusterRole, IngressClass)', 'Monitoring: cAdvisor DaemonSet on every node'] } },
+      { h: { fr: 'Architecture', en: 'Architecture' }, bullets: {
+        fr: ['Traefik 2.7 en Ingress controller (2 répliques), exposé en NodePort, avec routage par nom de domaine', 'Haute disponibilité : 2 répliques et anti-affinity stricte pour répartir les pods sur des nœuds différents', 'Mises à jour progressives (RollingUpdate) et limites mémoire sur chaque conteneur', 'Configuration dans des ConfigMaps, mots de passe dans des Secrets, isolation par namespaces'],
+        en: ['Traefik 2.7 as Ingress controller (2 replicas), exposed via NodePort, with host-based routing', 'High availability: 2 replicas and strict anti-affinity to spread pods across nodes', 'Rolling updates and memory limits on every container', 'Configuration in ConfigMaps, passwords in Secrets, isolation with namespaces'] } },
       { h: { fr: 'Ce que j’ai appris', en: 'What I learned' }, text: {
-        fr: "Ce projet m'a appris à raisonner en infrastructure : comment le trafic arrive jusqu'aux services, comment ils communiquent entre eux et comment les surveiller.",
-        en: 'This project taught me to think in terms of infrastructure: how traffic reaches the services, how they talk to each other and how to monitor them.' } }
+        fr: "Ce projet m'a appris à raisonner en infrastructure : comment le trafic arrive jusqu'aux services, comment ils communiquent entre eux, comment survivre à la perte d'un nœud et comment les surveiller.",
+        en: 'This project taught me to think in terms of infrastructure: how traffic reaches the services, how they talk to each other, how to survive losing a node and how to monitor them.' } }
     ],
-    skills: ['Kubernetes', 'Google Cloud / GKE', 'Traefik', 'cAdvisor', 'Docker']
+    skills: ['Kubernetes', 'Google Cloud / GKE', 'kubectl', 'Traefik', 'cAdvisor', 'PostgreSQL', 'Redis'],
+    link: 'https://github.com/LadjiKARAMOKO22/T-DOP-603-orchestration-kubernetes'
   },
   {
     slug: 'audit-securite-linux',
