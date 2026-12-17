@@ -6,11 +6,18 @@ const burger = document.getElementById('burger');
 const mnav = document.getElementById('mnav');
 
 function showPage(id) {
-  if (!document.getElementById(id)) id = 'accueil';
+  // #projets/<slug> : page de détail d'une réalisation (voir projects.js)
+  const m = /^projets\/(.+)$/.exec(id);
+  if (m && Projects.open(decodeURIComponent(m[1]))) id = 'projet';
+  else {
+    Projects.close();
+    if (id === 'projet' || !document.getElementById(id)) id = 'accueil';
+  }
+  const navId = id === 'projet' ? 'projects' : id;
   pages.forEach(p => p.classList.toggle('active', p.id === id));
   // lien actif dans le menu ordinateur et dans le menu mobile
   document.querySelectorAll('.nav a.l, #mnav a').forEach(l => {
-    const on = l.dataset.page === id;
+    const on = l.dataset.page === navId;
     l.classList.toggle('on', on);
     if (on) l.setAttribute('aria-current', 'page'); else l.removeAttribute('aria-current');
   });
@@ -24,16 +31,17 @@ window.addEventListener('hashchange', () => showPage(location.hash.slice(1)));
 showPage(location.hash.slice(1) || 'accueil');
 
 // « Engagez-moi » : ouvre la page Contact directement sur le formulaire
-document.querySelectorAll('[data-form]').forEach(a => {
-  a.addEventListener('click', e => {
-    e.preventDefault();
-    history.pushState(null, '', '#contact');
-    showPage('contact');
-    const form = document.getElementById('contact-form');
-    form.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    // sur téléphone on évite d'ouvrir le clavier d'office
-    if (matchMedia('(pointer: fine)').matches) document.getElementById('f-name').focus({ preventScroll: true });
-  });
+// (écoute au niveau du document : marche aussi pour les boutons créés par projects.js)
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-form]');
+  if (!a) return;
+  e.preventDefault();
+  history.pushState(null, '', '#contact');
+  showPage('contact');
+  const form = document.getElementById('contact-form');
+  form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  // sur téléphone on évite d'ouvrir le clavier d'office
+  if (matchMedia('(pointer: fine)').matches) document.getElementById('f-name').focus({ preventScroll: true });
 });
 
 // ===================== MENU MOBILE =====================
@@ -71,14 +79,7 @@ document.querySelectorAll('.tab').forEach(tab => {
   });
 });
 
-// ===================== FILTRES « MES RÉALISATIONS » =====================
-document.querySelectorAll('.filter').forEach(btn => {
-  btn.addEventListener('click', () => {
-    document.querySelectorAll('.filter').forEach(b => b.classList.toggle('on', b === btn));
-    const f = btn.dataset.filter;
-    document.querySelectorAll('.proj').forEach(p => p.classList.toggle('hide', f !== 'all' && p.dataset.cat !== f));
-  });
-});
+// Filtres et pages de « Mes réalisations » : voir projects.js
 
 // ===================== FORMULAIRE (Web3Forms) =====================
 // Clé gratuite à obtenir sur https://web3forms.com : les messages arrivent dans votre boîte mail.

@@ -422,105 +422,16 @@
       <div class="wrap">
         <h2 class="title" data-i18n="proj.title">Mes <span class="o">Réalisations</span></h2>
 
-        <div class="filters">
-          <button class="filter on" data-filter="all" data-i18n="proj.f.all">Tout</button>
-          <button class="filter" data-filter="cloud">Cloud &amp; DevOps</button>
-          <button class="filter" data-filter="secu" data-i18n="proj.f.secu">Sécurité</button>
-          <button class="filter" data-filter="web">Web &amp; Backend</button>
-        </div>
-
-        <div class="projects">
-          <article class="proj" data-cat="cloud">
-            <div class="proj-top" style="--c1:#326CE5;--c2:#1b3f8f"><i class="fa-solid fa-dharmachakra"></i></div>
-            <div class="proj-body">
-              <span class="badge" data-i18n="proj.1.badge">Cloud · Juin 2026</span>
-              <h3 data-i18n="proj.1.title">Orchestration de conteneurs</h3>
-              <p data-i18n="proj.1.desc">Déploiement d'une <strong>application multi-services (5 services)</strong> sur un <strong>cluster Kubernetes multi-nœuds (GKE)</strong>. Routage avec Traefik ; supervision avec cAdvisor.</p>
-              <dl class="proj-meta">
-                <div><dt data-i18n="proj.ctx">Contexte</dt><dd data-i18n="proj.1.ctx">Projet Epitech · 2 semaines</dd></div>
-                <div><dt data-i18n="proj.goal">Objectif</dt><dd data-i18n="proj.1.goal">Déployer et exposer une application multi-services sur un cluster Kubernetes managé, avec routage et supervision.</dd></div>
-              </dl>
-              <div class="chips"><span class="chip">Kubernetes</span><span class="chip">GKE</span><span class="chip">Traefik</span><span class="chip">cAdvisor</span></div>
-              <span class="proj-link off" data-i18n="proj.private"><i class="fa-solid fa-lock"></i> Code source privé (dépôt Epitech)</span>
-            </div>
-          </article>
-
-          <article class="proj" data-cat="secu">
-            <div class="proj-top" style="--c1:#7B2FF7;--c2:#4b1aa3"><i class="fa-solid fa-user-secret"></i></div>
-            <div class="proj-body">
-              <span class="badge" data-i18n="proj.2.badge">Sécurité · Août 2026</span>
-              <h3 data-i18n="proj.2.title">Audit de sécurité offensive sur Linux</h3>
-              <p data-i18n="proj.2.desc">Exploitation de vulnérabilités système et réseau (<strong>injection de commande, SUID, cron, secrets exposés</strong>) avec Nmap et ffuf. Analyse des flux et surfaces d'attaque réseau ; documentation des failles identifiées.</p>
-              <dl class="proj-meta">
-                <div><dt data-i18n="proj.ctx">Contexte</dt><dd data-i18n="proj.2.ctx">Projet Epitech · 2 semaines</dd></div>
-                <div><dt data-i18n="proj.goal">Objectif</dt><dd data-i18n="proj.2.goal">Identifier et exploiter les failles d'une machine Linux, puis documenter les vulnérabilités trouvées.</dd></div>
-              </dl>
-              <div class="chips"><span class="chip">Linux</span><span class="chip">Nmap</span><span class="chip">ffuf</span></div>
-              <span class="proj-link off" data-i18n="proj.private"><i class="fa-solid fa-lock"></i> Code source privé (dépôt Epitech)</span>
-            </div>
-          </article>
-
-          <article class="proj" data-cat="web">
-            <div class="proj-top" style="--c1:#2a9d8f;--c2:#1a5f57"><i class="fa-solid fa-comments"></i></div>
-            <div class="proj-body">
-              <span class="badge" data-i18n="proj.3.badge">Backend · Janv. - Mars 2026</span>
-              <h3 data-i18n="proj.3.title">Application de chat temps réel</h3>
-              <p data-i18n="proj.3.desc">Architecture backend et flux de communication <strong>temps réel (WebSocket)</strong> avec MongoDB et PostgreSQL : messagerie instantanée, statuts online/offline, indicateur « en train d'écrire ».</p>
-              <dl class="proj-meta">
-                <div><dt data-i18n="proj.ctx">Contexte</dt><dd data-i18n="proj.3.ctx">Projet Epitech · 3 mois</dd></div>
-                <div><dt data-i18n="proj.goal">Objectif</dt><dd data-i18n="proj.3.goal">Concevoir l'architecture backend d'une messagerie instantanée avec des échanges en temps réel.</dd></div>
-              </dl>
-              <div class="chips"><span class="chip">WebSocket</span><span class="chip">MongoDB</span><span class="chip">PostgreSQL</span></div>
-              <span class="proj-link off" data-i18n="proj.private"><i class="fa-solid fa-lock"></i> Code source privé (dépôt Epitech)</span>
-            </div>
-          </article>
-
-          <article class="proj" data-cat="web">
-            <div class="proj-top" style="--c1:#e05d44;--c2:#8f3424"><i class="fa-solid fa-briefcase"></i></div>
-            <div class="proj-body">
-              <span class="badge" data-i18n="proj.4.badge">Full stack · Nov. 2025</span>
-              <h3 data-i18n="proj.4.title">Plateforme d'offres d'emploi</h3>
-              <p data-i18n="proj.4.desc">Application <strong>web full stack</strong>, de la conception à la mise en production : offres, comptes utilisateurs/admin, tableau de bord.</p>
-              <dl class="proj-meta">
-                <div><dt data-i18n="proj.ctx">Contexte</dt><dd data-i18n="proj.4.ctx">Projet Epitech · 1 mois</dd></div>
-                <div><dt data-i18n="proj.goal">Objectif</dt><dd data-i18n="proj.4.goal">Mener une application web complète de la conception à la mise en production.</dd></div>
-              </dl>
-              <div class="chips"><span class="chip">SQLite3</span><span class="chip">phpMyAdmin</span></div>
-              <span class="proj-link off" data-i18n="proj.private"><i class="fa-solid fa-lock"></i> Code source privé (dépôt Epitech)</span>
-            </div>
-          </article>
-
-          <article class="proj" data-cat="cloud">
-            <div class="proj-top" style="--c1:#F28B0C;--c2:#a6520a"><i class="fa-brands fa-docker"></i></div>
-            <div class="proj-body">
-              <span class="badge" data-i18n="proj.5.badge">DevOps · Projet personnel</span>
-              <h3>Pipeline CI/CD Docker &amp; Jenkins</h3>
-              <p data-i18n="proj.5.desc">Chaîne d'<strong>intégration et de déploiement continus</strong> sur Ubuntu (WSL).</p>
-              <dl class="proj-meta">
-                <div><dt data-i18n="proj.ctx">Contexte</dt><dd data-i18n="proj.perso">Projet personnel</dd></div>
-                <div><dt data-i18n="proj.goal">Objectif</dt><dd data-i18n="proj.5.goal">Automatiser la construction et le déploiement d'applications conteneurisées.</dd></div>
-              </dl>
-              <div class="chips"><span class="chip">Docker</span><span class="chip">Jenkins</span><span class="chip">Ubuntu</span></div>
-              <a class="proj-link" href="https://github.com/LadjiKARAMOKO22" target="_blank" rel="noopener" data-i18n="proj.github"><i class="fa-brands fa-github"></i> Voir mon GitHub ↗</a>
-            </div>
-          </article>
-
-          <article class="proj" data-cat="cloud">
-            <div class="proj-top" style="--c1:#3776AB;--c2:#1f4566"><i class="fa-brands fa-python"></i></div>
-            <div class="proj-body">
-              <span class="badge" data-i18n="proj.6.badge">Automatisation · Projet personnel</span>
-              <h3 data-i18n="proj.6.title">Scripts Python &amp; automatisation</h3>
-              <p data-i18n="proj.6.desc">Scripts de <strong>traitement de données</strong> et d'interfaçage avec des bases de données.</p>
-              <dl class="proj-meta">
-                <div><dt data-i18n="proj.ctx">Contexte</dt><dd data-i18n="proj.perso">Projet personnel</dd></div>
-                <div><dt data-i18n="proj.goal">Objectif</dt><dd data-i18n="proj.6.goal">Automatiser des traitements de données répétitifs et les relier à des bases de données.</dd></div>
-              </dl>
-              <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span></div>
-              <a class="proj-link" href="https://github.com/LadjiKARAMOKO22" target="_blank" rel="noopener" data-i18n="proj.github"><i class="fa-brands fa-github"></i> Voir mon GitHub ↗</a>
-            </div>
-          </article>
-        </div>
+        <!-- Filtres et cartes générés par projects.js (les projets sont décrits dans ce fichier) -->
+        <div class="filters" id="filters-source"></div>
+        <div class="filters filters-sm" id="filters-cat"></div>
+        <div class="plist" id="project-list"></div>
       </div>
+    </section>
+
+    <!---------------------- DÉTAIL D'UNE RÉALISATION (#projets/<slug>) ---------------------->
+    <section class="page" id="projet">
+      <div class="wrap" id="project-detail"></div>
     </section>
 
     <!---------------------- SOFT SKILLS ---------------------->
@@ -643,6 +554,7 @@
   </footer>
 
   <script src="i18n.js"></script>
+  <script src="projects.js"></script>
   <script src="javascript.js"></script>
 </body>
 </html>

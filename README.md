@@ -53,8 +53,9 @@ Aucun framework ni étape de build : le site fonctionne tel quel.
 ├── CV_LADJI_KARAMOKO_EN.pdf # CV en anglais (bouton « My resume », site en anglais)
 ├── index.html               # Structure et contenu de toutes les pages
 ├── style.css                # Thème, mise en page, animations, responsive
-├── javascript.js            # Navigation, menu mobile, effet de frappe, onglets, filtres, formulaire
+├── javascript.js            # Navigation, menu mobile, effet de frappe, onglets, formulaire
 ├── i18n.js                  # Traduction FR / EN (bouton dans la barre de navigation, lien ?lang=en)
+├── projects.js              # Mes réalisations : données FR/EN des projets, filtres, pages de détail (#projets/<slug>)
 └── README.md
 ```
 

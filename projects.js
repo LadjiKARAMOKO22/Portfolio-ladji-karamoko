@@ -1,0 +1,371 @@
+// ===================== MES RÉALISATIONS =====================
+// Les projets sont décrits ici une seule fois, en français et en anglais.
+// La liste (#projects) et la page de détail (#projets/<slug>) sont construites à partir de ces données.
+//
+// Ajouter des captures d'écran à un projet : mettre les images dans image/projets/
+// puis renseigner  image: 'image/projets/mon-projet.png'  (visuel principal)
+// et/ou            gallery: ['image/projets/capture-1.png', 'image/projets/capture-2.png']
+
+const PROJECTS = [
+  {
+    slug: 'kubernetes-gke',
+    cat: 'cloud', source: 'epitech',
+    icon: 'fa-solid fa-dharmachakra', c1: '#326CE5', c2: '#1b3f8f',
+    date: { fr: 'Juin 2026 · 2 semaines', en: 'June 2026 · 2 weeks' },
+    title: { fr: 'Orchestration de conteneurs sur Kubernetes', en: 'Container orchestration on Kubernetes' },
+    excerpt: {
+      fr: "Déploiement d'une application multi-services (5 services) sur un cluster Kubernetes multi-nœuds managé (GKE), avec routage et supervision.",
+      en: 'Deployment of a multi-service application (5 services) on a managed multi-node Kubernetes cluster (GKE), with routing and monitoring.'
+    },
+    intro: {
+      fr: "Projet Epitech de deux semaines : déployer et exposer une application composée de cinq services sur un cluster Kubernetes managé dans Google Cloud.",
+      en: 'Two-week Epitech project: deploy and expose an application made of five services on a managed Kubernetes cluster in Google Cloud.'
+    },
+    sections: [
+      { h: { fr: 'Ce que j’ai fait', en: 'What I did' }, bullets: {
+        fr: ['Déploiement des 5 services sur un cluster Kubernetes multi-nœuds (GKE)', 'Routage et gestion des flux entrants avec Traefik', 'Supervision des conteneurs avec cAdvisor'],
+        en: ['Deployed the 5 services on a multi-node Kubernetes cluster (GKE)', 'Ingress routing and traffic management with Traefik', 'Container monitoring with cAdvisor'] } },
+      { h: { fr: 'Ce que j’ai appris', en: 'What I learned' }, text: {
+        fr: "Ce projet m'a appris à raisonner en infrastructure : comment le trafic arrive jusqu'aux services, comment ils communiquent entre eux et comment les surveiller.",
+        en: 'This project taught me to think in terms of infrastructure: how traffic reaches the services, how they talk to each other and how to monitor them.' } }
+    ],
+    skills: ['Kubernetes', 'Google Cloud / GKE', 'Traefik', 'cAdvisor', 'Docker']
+  },
+  {
+    slug: 'audit-securite-linux',
+    cat: 'secu', source: 'epitech',
+    icon: 'fa-solid fa-user-secret', c1: '#7B2FF7', c2: '#4b1aa3',
+    date: { fr: 'Août 2026 · 2 semaines', en: 'Aug. 2026 · 2 weeks' },
+    title: { fr: 'Audit de sécurité offensive sur Linux', en: 'Offensive security audit on Linux' },
+    excerpt: {
+      fr: "Test d'intrusion sur des environnements Linux : exploitation de failles système et réseau, puis documentation des vulnérabilités trouvées.",
+      en: 'Penetration test on Linux environments: exploiting system and network weaknesses, then documenting the vulnerabilities found.'
+    },
+    intro: {
+      fr: "Projet Epitech de deux semaines : se placer du côté de l'attaquant pour identifier et exploiter les failles d'une machine Linux.",
+      en: "Two-week Epitech project: take the attacker's side to find and exploit the weaknesses of a Linux machine."
+    },
+    sections: [
+      { h: { fr: 'Ce que j’ai fait', en: 'What I did' }, bullets: {
+        fr: ['Reconnaissance et découverte des services avec Nmap et ffuf', 'Exploitation de vulnérabilités : injection de commande, binaires SUID, tâches cron, secrets exposés', 'Analyse des flux et des surfaces d’attaque réseau', 'Documentation des failles identifiées'],
+        en: ['Reconnaissance and service discovery with Nmap and ffuf', 'Exploited vulnerabilities: command injection, SUID binaries, cron jobs, exposed secrets', 'Analyzed network flows and attack surfaces', 'Documented the vulnerabilities found'] } },
+      { h: { fr: 'Ce que j’ai appris', en: 'What I learned' }, text: {
+        fr: "Exploiter ces failles m'a montré l'importance de sécuriser chaque couche d'un système, une compétence clé pour automatiser des infrastructures fiables.",
+        en: 'Exploiting these weaknesses showed me how important it is to secure every layer of a system, a key skill for automating reliable infrastructure.' } }
+    ],
+    skills: ['Linux', 'Nmap', 'ffuf', 'Exegol', 'Pentest']
+  },
+  {
+    slug: 'stage-devops',
+    cat: 'cloud', source: 'entreprise',
+    icon: 'fa-brands fa-gitlab', c1: '#E24329', c2: '#8f2a19',
+    date: { fr: 'Mai - Août 2024 · 3 mois', en: 'May - Aug. 2024 · 3 months' },
+    title: { fr: 'Stage DevOps : CI/CD et Infrastructure as Code', en: 'DevOps internship: CI/CD and Infrastructure as Code' },
+    excerpt: {
+      fr: 'Chez Sweet Bazar Company : pipelines GitLab CI/CD, conteneurisation Docker, provisionnement avec Terraform et configuration avec Ansible.',
+      en: 'At Sweet Bazar Company: GitLab CI/CD pipelines, Docker containerization, provisioning with Terraform and configuration with Ansible.'
+    },
+    intro: {
+      fr: 'Stage de trois mois chez Sweet Bazar Company (Paris), au sein de l’équipe technique, pour automatiser la livraison des applications et la gestion de l’infrastructure.',
+      en: 'Three-month internship at Sweet Bazar Company (Paris), in the tech team, to automate application delivery and infrastructure management.'
+    },
+    sections: [
+      { h: { fr: 'Missions', en: 'Tasks' }, bullets: {
+        fr: ['Conception et maintenance de pipelines CI/CD avec GitLab CI/CD pour automatiser le build, les tests et le déploiement', 'Conteneurisation des applications avec Docker et préparation des environnements de déploiement', 'Provisionnement des infrastructures avec Terraform et configuration des serveurs avec Ansible', 'Mise en place de la supervision et de la centralisation des logs'],
+        en: ['Designed and maintained GitLab CI/CD pipelines to automate build, testing and deployment', 'Containerized applications with Docker and prepared deployment environments', 'Provisioned infrastructure with Terraform and configured servers with Ansible', 'Set up monitoring and centralized logging'] } },
+      { h: { fr: 'Résultat', en: 'Outcome' }, text: {
+        fr: 'Des déploiements automatisés et reproductibles, et une meilleure visibilité sur les environnements applicatifs.',
+        en: 'Automated, reproducible deployments and better visibility over application environments.' } }
+    ],
+    skills: ['GitLab CI/CD', 'Docker', 'Terraform', 'Ansible', 'Linux']
+  },
+  {
+    slug: 'chat-temps-reel',
+    cat: 'web', source: 'epitech',
+    icon: 'fa-solid fa-comments', c1: '#2a9d8f', c2: '#1a5f57',
+    date: { fr: 'Janv. - Mars 2026 · 3 mois', en: 'Jan. - Mar. 2026 · 3 months' },
+    title: { fr: 'Application de chat temps réel', en: 'Real-time chat application' },
+    excerpt: {
+      fr: 'Architecture backend d’une messagerie instantanée : WebSocket, statuts en ligne / hors ligne, indicateur « en train d’écrire ».',
+      en: 'Backend architecture of an instant messaging app: WebSocket, online / offline status, "is typing" indicator.'
+    },
+    intro: {
+      fr: 'Projet Epitech de trois mois : concevoir l’architecture backend d’une messagerie instantanée avec des échanges en temps réel.',
+      en: 'Three-month Epitech project: design the backend architecture of an instant messaging app with real-time exchanges.'
+    },
+    sections: [
+      { h: { fr: 'Ce que j’ai fait', en: 'What I did' }, bullets: {
+        fr: ['Flux de communication temps réel avec WebSocket', 'Messagerie instantanée, statuts online / offline, indicateur « en train d’écrire »', 'Stockage des données avec MongoDB et PostgreSQL'],
+        en: ['Real-time communication flows with WebSocket', 'Instant messaging, online / offline status, "is typing" indicator', 'Data storage with MongoDB and PostgreSQL'] } },
+      { h: { fr: 'Ce que j’ai appris', en: 'What I learned' }, text: {
+        fr: 'La communication en temps réel et l’utilisation de plusieurs bases de données dans une même application.',
+        en: 'Real-time communication and working with several databases in the same application.' } }
+    ],
+    skills: ['WebSocket', 'MongoDB', 'PostgreSQL', 'JavaScript']
+  },
+  {
+    slug: 'plateforme-emploi',
+    cat: 'web', source: 'epitech',
+    icon: 'fa-solid fa-briefcase', c1: '#e05d44', c2: '#8f3424',
+    image: 'image/projets/jobboard-accueil.webp',
+    gallery: [
+      'image/projets/jobboard-accueil.webp',
+      'image/projets/jobboard-offres.webp',
+      'image/projets/jobboard-detail-offre.webp',
+      'image/projets/jobboard-espace-recruteur.webp'
+    ],
+    date: { fr: 'Nov. 2025 · 1 mois', en: 'Nov. 2025 · 1 month' },
+    title: { fr: 'Plateforme d’offres d’emploi', en: 'Job board platform' },
+    excerpt: {
+      fr: 'Application web full stack (React, Express, MySQL) : recherche d’offres, candidatures, espace recruteur et back-office administrateur.',
+      en: 'Full-stack web application (React, Express, MySQL): job search, applications, recruiter space and admin back office.'
+    },
+    intro: {
+      fr: 'Projet Epitech d’un mois, et mon premier projet mené de la conception à la mise en production : une plateforme où les recruteurs publient leurs offres et où les candidats postulent.',
+      en: 'One-month Epitech project, and my first project taken from design to production: a platform where recruiters publish job offers and candidates apply.'
+    },
+    sections: [
+      { h: { fr: 'Fonctionnalités', en: 'Features' }, bullets: {
+        fr: ['Recherche d’offres par mot-clé, ville et type de contrat (CDI, CDD, alternance, stage)', 'Candidature en ligne, avec ou sans compte, et dépôt de CV', 'Espace recruteur : publication et modification des annonces, suivi des candidatures', 'Back-office administrateur : gestion des candidats, des entreprises et des offres', 'Notifications pour suivre l’avancement des candidatures'],
+        en: ['Job search by keyword, city and contract type (permanent, fixed-term, work-study, internship)', 'Online application, with or without an account, and resume upload', 'Recruiter space: publish and edit job offers, track applications', 'Admin back office: manage candidates, companies and job offers', 'Notifications to follow application progress'] } },
+      { h: { fr: 'Architecture', en: 'Architecture' }, bullets: {
+        fr: ['Frontend React + TypeScript (Vite), Tailwind CSS', 'API REST Node.js / Express organisée en routes, contrôleurs et services', 'Base de données MySQL avec un système de migrations', 'Authentification JWT et accès protégés selon le rôle (candidat, recruteur, admin)'],
+        en: ['React + TypeScript frontend (Vite), Tailwind CSS', 'Node.js / Express REST API organized into routes, controllers and services', 'MySQL database with a migration system', 'JWT authentication and role-based access (candidate, recruiter, admin)'] } },
+      { h: { fr: 'Ce que j’ai appris', en: 'What I learned' }, text: {
+        fr: 'Structurer une application complète, de la base de données à l’interface, et sécuriser l’accès selon le rôle de chaque utilisateur.',
+        en: 'How to structure a complete application, from database to interface, and secure access according to each user’s role.' } }
+    ],
+    skills: ['React', 'TypeScript', 'Tailwind CSS', 'Node.js / Express', 'MySQL', 'JWT'],
+    link: 'https://github.com/LadjiKARAMOKO22/T-WEB-501-job-board'
+  },
+  {
+    slug: 'site-wordpress',
+    cat: 'web', source: 'entreprise',
+    icon: 'fa-brands fa-wordpress', c1: '#21759B', c2: '#11425a',
+    date: { fr: 'Oct. 2021 - Janv. 2022 · 3 mois', en: 'Oct. 2021 - Jan. 2022 · 3 months' },
+    title: { fr: 'Site WordPress de Coursier Médical', en: 'Coursier Médical WordPress website' },
+    excerpt: {
+      fr: 'Développement et maintenance du site d’une entreprise de coursiers médicaux à Abidjan, avec un temps de chargement réduit de 30 %.',
+      en: 'Development and maintenance of a medical courier company website in Abidjan, with a 30% faster page load time.'
+    },
+    intro: {
+      fr: 'Mission de développeur WordPress chez Coursier Médical (Abidjan, Côte d’Ivoire).',
+      en: 'WordPress developer assignment at Coursier Médical (Abidjan, Côte d’Ivoire).'
+    },
+    sections: [
+      { h: { fr: 'Missions', en: 'Tasks' }, bullets: {
+        fr: ['Intégration et mise en page de contenus (pages coursiers, facturation)', 'Analyse des besoins clients et des demandes techniques avant validation', 'Maintenance évolutive et corrective du site (contenu, interface)'],
+        en: ['Content integration and layout (courier pages, invoicing)', 'Analyzed client needs and technical requests before approval', 'Evolutive and corrective maintenance of the website (content, interface)'] } },
+      { h: { fr: 'Résultat', en: 'Outcome' }, text: {
+        fr: 'Temps de chargement réduit de 30 % grâce à la compression des images et à la mise en cache.',
+        en: '30% faster page load time thanks to image compression and caching.' } }
+    ],
+    skills: ['WordPress', 'HTML/CSS', 'Performance web']
+  },
+  {
+    slug: 'pipeline-jenkins',
+    cat: 'cloud', source: 'perso',
+    icon: 'fa-brands fa-jenkins', c1: '#F28B0C', c2: '#a6520a',
+    date: { fr: 'Projet personnel', en: 'Personal project' },
+    title: { fr: 'Pipeline CI/CD Docker & Jenkins', en: 'Docker & Jenkins CI/CD pipeline' },
+    excerpt: {
+      fr: 'Chaîne d’intégration et de déploiement continus sur Ubuntu (WSL) pour automatiser la construction et le déploiement d’applications conteneurisées.',
+      en: 'Continuous integration and deployment pipeline on Ubuntu (WSL) to automate the build and deployment of containerized applications.'
+    },
+    intro: {
+      fr: 'Projet personnel pour pratiquer l’intégration et le déploiement continus en dehors des projets d’école.',
+      en: 'Personal project to practice continuous integration and deployment outside of school projects.'
+    },
+    sections: [
+      { h: { fr: 'Objectif', en: 'Goal' }, text: {
+        fr: 'Automatiser la construction et le déploiement d’applications conteneurisées avec Docker et Jenkins, sur Ubuntu (WSL).',
+        en: 'Automate the build and deployment of containerized applications with Docker and Jenkins, on Ubuntu (WSL).' } }
+    ],
+    skills: ['Docker', 'Jenkins', 'Ubuntu', 'WSL'],
+    link: 'https://github.com/LadjiKARAMOKO22'
+  },
+  {
+    slug: 'scripts-python',
+    cat: 'cloud', source: 'perso',
+    icon: 'fa-brands fa-python', c1: '#3776AB', c2: '#1f4566',
+    date: { fr: 'Projet personnel', en: 'Personal project' },
+    title: { fr: 'Scripts Python & automatisation', en: 'Python scripts & automation' },
+    excerpt: {
+      fr: 'Scripts de traitement de données et d’interfaçage avec des bases de données.',
+      en: 'Data processing scripts and database integration.'
+    },
+    intro: {
+      fr: 'Projet personnel pour automatiser des traitements de données répétitifs.',
+      en: 'Personal project to automate repetitive data processing.'
+    },
+    sections: [
+      { h: { fr: 'Objectif', en: 'Goal' }, text: {
+        fr: 'Automatiser des traitements de données répétitifs et les relier à des bases de données.',
+        en: 'Automate repetitive data processing and connect it to databases.' } }
+    ],
+    skills: ['Python', 'SQL'],
+    link: 'https://github.com/LadjiKARAMOKO22'
+  }
+];
+
+const Projects = (function () {
+  const UI = {
+    fr: {
+      all: 'Tous', sources: { epitech: 'Epitech', entreprise: 'Entreprise', perso: 'Perso' },
+      cats: { all: 'Tout', cloud: 'Cloud & DevOps', secu: 'Sécurité', web: 'Web & Backend' },
+      empty: 'Aucune réalisation ne correspond à ces filtres pour l’instant.',
+      back: 'Retour aux réalisations', skills: 'Compétences utilisées',
+      github: 'Voir le code', private: 'Code source privé (dépôt Epitech)',
+      next: 'Réalisation suivante', visual: 'visuel', close: 'Fermer', prev: 'Image précédente', nextImg: 'Image suivante',
+      ctaTitle: 'Ce profil vous intéresse ?',
+      ctaText: 'Je recherche une alternance de 33 mois dès janvier 2027, au rythme de 4 semaines en entreprise / 2 semaines à l’école.',
+      hire: 'Engagez-moi', cv: 'Mon CV ↗', cvHref: 'CV%20LADJI_KARAMOKO.pdf'
+    },
+    en: {
+      all: 'All', sources: { epitech: 'Epitech', entreprise: 'Company', perso: 'Personal' },
+      cats: { all: 'All', cloud: 'Cloud & DevOps', secu: 'Security', web: 'Web & Backend' },
+      empty: 'No project matches these filters yet.',
+      back: 'Back to projects', skills: 'Skills used',
+      github: 'View the code', private: 'Private source code (Epitech repository)',
+      next: 'Next project', visual: 'image', close: 'Close', prev: 'Previous image', nextImg: 'Next image',
+      ctaTitle: 'Interested in my profile?',
+      ctaText: "I'm looking for a 33-month work-study position from January 2027, on a 4 weeks at the company / 2 weeks at school schedule.",
+      hire: 'Hire me', cv: 'My resume ↗', cvHref: 'CV_LADJI_KARAMOKO_EN.pdf'
+    }
+  };
+
+  const filterSrc = document.getElementById('filters-source');
+  const filterCat = document.getElementById('filters-cat');
+  const list = document.getElementById('project-list');
+  const detail = document.getElementById('project-detail');
+  let source = 'all', cat = 'all', current = null, lightboxIndex = null;
+
+  const lang = () => (typeof i18n !== 'undefined' ? i18n.lang : 'fr');
+  const ui = () => UI[lang()];
+  const L = v => (v && typeof v === 'object' && !Array.isArray(v) ? v[lang()] ?? v.fr : v);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  function thumb(p, cls) {
+    return p.image
+      ? `<div class="${cls}"><img src="${esc(p.image)}" alt="${esc(L(p.title))}" loading="lazy" decoding="async"></div>`
+      : `<div class="${cls} is-icon" style="--c1:${p.c1};--c2:${p.c2}"><i class="${p.icon}" aria-hidden="true"></i></div>`;
+  }
+  const badge = p => `<span class="src-badge src-${p.source}">${esc(ui().sources[p.source])}</span>`;
+
+  // ---------- liste ----------
+  function renderFilters() {
+    const t = ui();
+    filterSrc.innerHTML = ['all', 'epitech', 'entreprise', 'perso'].map(v =>
+      `<button type="button" class="filter f-${v}${source === v ? ' on' : ''}" aria-pressed="${source === v}" data-source="${v}">${esc(v === 'all' ? t.all : t.sources[v])}</button>`).join('');
+    filterCat.innerHTML = ['all', 'cloud', 'secu', 'web'].map(v =>
+      `<button type="button" class="filter sm${cat === v ? ' on' : ''}" aria-pressed="${cat === v}" data-cat="${v}">${esc(t.cats[v])}</button>`).join('');
+  }
+
+  function renderList() {
+    const items = PROJECTS.filter(p => (source === 'all' || p.source === source) && (cat === 'all' || p.cat === cat));
+    list.innerHTML = items.length ? items.map(p => `
+      <a class="pcard" href="#projets/${p.slug}">
+        ${thumb(p, 'pcard-thumb')}
+        <div class="pcard-body">
+          <div class="pmeta">${badge(p)}<span class="ptag">${esc(ui().cats[p.cat])}</span></div>
+          <h3>${esc(L(p.title))}</h3>
+          <p>${esc(L(p.excerpt))}</p>
+        </div>
+        <span class="parrow" aria-hidden="true">↗</span>
+      </a>`).join('') : `<p class="pempty">${esc(ui().empty)}</p>`;
+  }
+
+  filterSrc.addEventListener('click', e => { const b = e.target.closest('[data-source]'); if (!b) return; source = b.dataset.source; renderFilters(); renderList(); });
+  filterCat.addEventListener('click', e => { const b = e.target.closest('[data-cat]'); if (!b) return; cat = b.dataset.cat; renderFilters(); renderList(); });
+
+  // ---------- page de détail ----------
+  function renderDetail(p) {
+    const t = ui();
+    const gallery = p.gallery || [];
+    const next = PROJECTS[(PROJECTS.indexOf(p) + 1) % PROJECTS.length];
+    const link = p.link
+      ? `<a class="btn o pd-link" href="${esc(p.link)}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> ${esc(L(p.linkLabel) || t.github)} ↗</a>`
+      : p.source === 'epitech' ? `<span class="pd-private"><i class="fa-solid fa-lock"></i> ${esc(t.private)}</span>` : '';
+    const sections = (p.sections || []).map(s => `
+      <h3>${esc(L(s.h))}</h3>
+      ${s.text ? `<p>${esc(L(s.text))}</p>` : ''}
+      ${s.bullets ? `<ul>${L(s.bullets).map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}`).join('');
+
+    document.title = `${L(p.title)} — Ladji Karamoko`;
+    detail.innerHTML = `
+      <a class="pd-back" href="#projects">← ${esc(t.back)}</a>
+      <div class="pd-grid">
+        <div class="pd-main">
+          ${thumb(p, 'pd-hero')}
+          ${gallery.length ? `<div class="pd-gallery">${gallery.map((g, i) =>
+            `<button type="button" class="pd-thumb" data-index="${i}"><img src="${esc(g)}" alt="${esc(L(p.title))} — ${t.visual} ${i + 1}" loading="lazy"></button>`).join('')}</div>` : ''}
+          <div class="pmeta pd-meta">${badge(p)}<span class="ptag">${esc(t.cats[p.cat])}</span><span class="pd-date">${esc(L(p.date))}</span></div>
+          <h2 class="pd-title">${esc(L(p.title))}</h2>
+          ${link}
+          <div class="pd-body">
+            <p class="pd-intro">${esc(L(p.intro))}</p>
+            ${sections}
+            <h3>${esc(t.skills)}</h3>
+            <div class="chips">${p.skills.map(s => `<span class="chip">${esc(s)}</span>`).join('')}</div>
+          </div>
+          <a class="pd-next" href="#projets/${next.slug}"><small>${esc(t.next)}</small><span>${esc(L(next.title))} →</span></a>
+        </div>
+        <aside class="pd-aside card">
+          <h3>${esc(t.ctaTitle)}</h3>
+          <p>${esc(t.ctaText)}</p>
+          <div class="pd-cta">
+            <a class="btn o" href="#contact" data-form>${esc(t.hire)}</a>
+            <a class="btn g" href="${t.cvHref}" target="_blank" rel="noopener">${esc(t.cv)}</a>
+          </div>
+        </aside>
+      </div>`;
+  }
+
+  detail.addEventListener('click', e => { const b = e.target.closest('.pd-thumb'); if (b) openLightbox(+b.dataset.index); });
+
+  // ---------- visionneuse d'images (galerie) ----------
+  const lb = document.createElement('div');
+  lb.className = 'lightbox'; lb.hidden = true;
+  lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true');
+  document.body.appendChild(lb);
+
+  function openLightbox(i) {
+    const g = current.gallery, t = ui();
+    lightboxIndex = (i + g.length) % g.length;
+    lb.innerHTML = `
+      <button type="button" class="lb-close" aria-label="${t.close}">✕</button>
+      ${g.length > 1 ? `<button type="button" class="lb-nav prev" aria-label="${t.prev}">←</button>` : ''}
+      <img class="lb-img" src="${esc(g[lightboxIndex])}" alt="${esc(L(current.title))} — ${t.visual} ${lightboxIndex + 1}">
+      ${g.length > 1 ? `<button type="button" class="lb-nav next" aria-label="${t.nextImg}">→</button>` : ''}`;
+    lb.hidden = false;
+    lb.querySelector('.lb-close').focus();
+  }
+  function closeLightbox() { lb.hidden = true; lightboxIndex = null; }
+  lb.addEventListener('click', e => {
+    if (e.target === lb || e.target.closest('.lb-close')) closeLightbox();
+    else if (e.target.closest('.lb-nav.prev')) openLightbox(lightboxIndex - 1);
+    else if (e.target.closest('.lb-nav.next')) openLightbox(lightboxIndex + 1);
+  });
+  window.addEventListener('keydown', e => {
+    if (lightboxIndex === null) return;
+    if (e.key === 'Escape') closeLightbox();
+    else if (e.key === 'ArrowLeft' && current.gallery.length > 1) openLightbox(lightboxIndex - 1);
+    else if (e.key === 'ArrowRight' && current.gallery.length > 1) openLightbox(lightboxIndex + 1);
+  });
+
+  // ---------- changement de langue ----------
+  function renderAll() { renderFilters(); renderList(); if (current) renderDetail(current); }
+  document.addEventListener('langchange', renderAll);
+  renderAll();
+
+  return {
+    // appelé par la navigation (javascript.js) pour une adresse #projets/<slug>
+    open(slug) {
+      const p = PROJECTS.find(x => x.slug === slug);
+      if (!p) return false;
+      current = p; closeLightbox(); renderDetail(p);
+      return true;
+    },
+    close() { current = null; closeLightbox(); document.title = 'Ladji Karamoko'; }
+  };
+})();
