@@ -190,7 +190,25 @@ const EN = {
   'form.send': 'Send',
 
   // pied de page
-  'footer.rights': '© 2026 Ladji Karamoko — All rights reserved.'
+  'footer.rights': '© 2026 Ladji Karamoko — All rights reserved.',
+
+  // politique de confidentialité
+  "privacy.title": "Privacy <span class=\"o\">Policy</span>",
+  "privacy.back": "← Back to home",
+  "privacy.intro": "This site is Ladji Karamoko's personal portfolio. This page simply explains what data is collected when you visit this site, and how it is used.",
+  "privacy.form.h": "Contact form",
+  "privacy.form.p": "When you fill in the contact form, the information you enter (name, email and message) is sent through the Web3Forms service, which emails it to me, for the sole purpose of replying to you. It is never sold, shared with third parties or used for advertising, and I keep it only as long as needed to correspond with you.",
+  "privacy.nav.h": "Browsing and analytics",
+  "privacy.nav.p": "This site uses no cookies and no analytics or advertising tracking tools. It only remembers the language you chose (French or English) in your browser's local storage: this information stays on your device and is never sent anywhere.",
+  "privacy.third.h": "Third-party resources",
+  "privacy.third.p": "To display properly, this site loads fonts from Google Fonts and Font Awesome icons from the cdnjs CDN (Cloudflare). As with any resource loaded from another server, your IP address and technical browsing information (browser, device) are sent to these services. No personal data is deliberately sent to them by this site.",
+  "privacy.links.h": "External links",
+  "privacy.links.p": "Links to LinkedIn, GitHub or WhatsApp take you to those services, which apply their own privacy policies.",
+  "privacy.host.h": "Hosting",
+  "privacy.host.p": "This site is hosted by Netlify, which may collect standard technical hosting data (IP address, access logs) as part of the normal operation of its service.",
+  "privacy.rights.h": "Your rights",
+  "privacy.rights.p": "Under the GDPR, you can at any time request access to, correction of or deletion of the data you sent through this site's form by writing to <a href=\"mailto:ladji.karamoko@epitech.eu\">ladji.karamoko@epitech.eu</a>. You can also lodge a complaint with the CNIL (French data protection authority).",
+  "footer.privacy": "Privacy policy"
 };
 
 // Messages affichés par javascript.js (formulaire), dans les deux langues
