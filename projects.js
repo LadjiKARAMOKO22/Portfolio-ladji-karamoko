@@ -36,25 +36,28 @@ const PROJECTS = [
     slug: 'audit-securite-linux',
     cat: 'secu', source: 'epitech',
     icon: 'fa-solid fa-user-secret', c1: '#7B2FF7', c2: '#4b1aa3',
+    image: 'image/projets/securite-methodologie.webp',
+    focus: 'left center',
+    gallery: ['image/projets/securite-methodologie.webp', 'image/projets/securite-vulnerabilites.webp', 'image/projets/securite-remediation.webp'],
     date: { fr: 'Août 2026 · 2 semaines', en: 'Aug. 2026 · 2 weeks' },
     title: { fr: 'Audit de sécurité offensive sur Linux', en: 'Offensive security audit on Linux' },
     excerpt: {
-      fr: "Test d'intrusion sur des environnements Linux : exploitation de failles système et réseau, puis documentation des vulnérabilités trouvées.",
-      en: 'Penetration test on Linux environments: exploiting system and network weaknesses, then documenting the vulnerabilities found.'
+      fr: "Test d'intrusion sur des machines Linux (Boot2Root) : 7 challenges résolus, 12 failles analysées avec leur référence CWE et une remédiation.",
+      en: 'Penetration testing on Linux machines (Boot2Root): 7 challenges solved, 12 vulnerabilities analyzed with their CWE reference and a fix.'
     },
     intro: {
-      fr: "Projet Epitech de deux semaines : se placer du côté de l'attaquant pour identifier et exploiter les failles d'une machine Linux.",
-      en: "Two-week Epitech project: take the attacker's side to find and exploit the weaknesses of a Linux machine."
+      fr: "Projet Epitech de deux semaines : se placer du côté de l'attaquant, dans un environnement d'entraînement encadré, pour trouver et exploiter les failles de machines Linux, puis rédiger un rapport par machine.",
+      en: "Two-week Epitech project: take the attacker's side, in a supervised training environment, to find and exploit the weaknesses of Linux machines, then write a report for each one."
     },
     sections: [
       { h: { fr: 'Ce que j’ai fait', en: 'What I did' }, bullets: {
-        fr: ['Reconnaissance et découverte des services avec Nmap et ffuf', 'Exploitation de vulnérabilités : injection de commande, binaires SUID, tâches cron, secrets exposés', 'Analyse des flux et des surfaces d’attaque réseau', 'Documentation des failles identifiées'],
-        en: ['Reconnaissance and service discovery with Nmap and ffuf', 'Exploited vulnerabilities: command injection, SUID binaries, cron jobs, exposed secrets', 'Analyzed network flows and attack surfaces', 'Documented the vulnerabilities found'] } },
+        fr: ['7 challenges Boot2Root résolus depuis Exegol, du premier accès jusqu’à l’accès root', 'Reconnaissance et énumération : Nmap, ffuf, gobuster, smbclient', 'Exploitation : injection de commande et de code, upload menant à une exécution de code, dossier .git exposé, secrets laissés en clair', 'Élévation de privilèges : partage Samba ouvert en écriture puis script cron exécuté en root', 'Un rapport par machine : vulnérabilité, référence CWE / OWASP, impact et remédiation'],
+        en: ['Solved 7 Boot2Root challenges from Exegol, from initial access to root', 'Reconnaissance and enumeration: Nmap, ffuf, gobuster, smbclient', 'Exploitation: command and code injection, file upload leading to code execution, exposed .git folder, secrets left in clear text', 'Privilege escalation: writable Samba share, then a cron script run as root', 'One report per machine: vulnerability, CWE / OWASP reference, impact and fix'] } },
       { h: { fr: 'Ce que j’ai appris', en: 'What I learned' }, text: {
-        fr: "Exploiter ces failles m'a montré l'importance de sécuriser chaque couche d'un système, une compétence clé pour automatiser des infrastructures fiables.",
-        en: 'Exploiting these weaknesses showed me how important it is to secure every layer of a system, a key skill for automating reliable infrastructure.' } }
+        fr: "La plupart des failles venaient de mauvaises configurations, pas d’exploits complexes : un secret oublié, une permission trop large. C’est ce que je surveille désormais quand j’automatise une infrastructure.",
+        en: 'Most weaknesses came from misconfigurations rather than complex exploits: a forgotten secret, an overly broad permission. That is what I now watch for when automating infrastructure.' } }
     ],
-    skills: ['Linux', 'Nmap', 'ffuf', 'Exegol', 'Pentest']
+    skills: ['Linux', 'Exegol', 'Nmap', 'ffuf', 'Pentest', 'CWE / OWASP']
   },
   {
     slug: 'stage-devops',
