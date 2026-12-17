@@ -5,6 +5,7 @@
 // Ajouter des captures d'écran à un projet : mettre les images dans image/projets/
 // puis renseigner  image: 'image/projets/mon-projet.png'  (visuel principal)
 // et/ou            gallery: ['image/projets/capture-1.png', 'image/projets/capture-2.png']
+// Si le sujet de l'image est coupé sur la carte, réglez son cadrage : focus: 'center bottom' (ou '25% 100%'…)
 
 const PROJECTS = [
   {
@@ -102,6 +103,47 @@ const PROJECTS = [
         en: 'Real-time communication and working with several databases in the same application.' } }
     ],
     skills: ['WebSocket', 'MongoDB', 'PostgreSQL', 'JavaScript']
+  },
+  {
+    slug: 'throne-rush',
+    cat: 'soft', source: 'epitech',
+    icon: 'fa-solid fa-chess-knight', c1: '#9a5b25', c2: '#3b2412',
+    image: 'image/projets/throne-rush-combat-chateau.webp',
+    focus: '25% 100%', // cadrage de l'image sur la carte : les combattants sont en bas à gauche
+    gallery: [
+      'image/projets/throne-rush-combat-chateau.webp',
+      'image/projets/throne-rush-menu.webp',
+      'image/projets/throne-rush-choix-combattant.webp',
+      'image/projets/throne-rush-choix-map.webp',
+      'image/projets/throne-rush-combat-crypte.webp',
+      'image/projets/throne-rush-combat-donjon.webp',
+      'image/projets/throne-rush-donjon-go.webp',
+      'image/projets/throne-rush-controles.webp',
+      'image/projets/throne-rush-victoire.webp'
+    ],
+    date: { fr: 'Nov. 2026 · 1 mois · équipe de 3', en: 'Nov. 2026 · 1 month · team of 3' },
+    title: { fr: 'Throne Rush : jeu de combat 2D', en: 'Throne Rush: 2D fighting game' },
+    excerpt: {
+      fr: 'Jeu de duel en pixel art développé en Java avec libGDX : deux joueurs s’affrontent sur trois cartes pour atteindre le trône adverse.',
+      en: 'Pixel-art duel game built in Java with libGDX: two players fight across three maps to reach the opponent’s throne.'
+    },
+    intro: {
+      fr: 'Projet Epitech réalisé en équipe de trois : un jeu de combat local à deux joueurs sur le même clavier. Chaque joueur doit vaincre son adversaire pour avancer jusqu’à son trône ; le premier à gagner la série de manches l’emporte.',
+      en: 'Epitech project built by a team of three: a local two-player fighting game on the same keyboard. Each player must defeat the opponent to move forward to their throne; the first to win the series of rounds wins the match.'
+    },
+    sections: [
+      { h: { fr: 'Le jeu', en: 'The game' }, bullets: {
+        fr: ['Deux classes de combattants : le Chevalier (coups rapides, portée courte) et le Lancier (longue portée, coups lents)', 'Attaques à deux hauteurs, saut, roulade et garde accroupie', 'Séries de 1, 3 ou 5 manches, avec réapparition des joueurs', 'Trois cartes : Château, Crypte et Donjon, avec fosses et plateformes', 'Touches reconfigurables et réglages du son sauvegardés'],
+        en: ['Two fighter classes: the Knight (fast strikes, short reach) and the Spearman (long reach, slow strikes)', 'Attacks at two heights, jump, roll and crouching guard', 'Series of 1, 3 or 5 rounds, with player respawn', 'Three maps: Castle, Crypt and Dungeon, with pits and platforms', 'Rebindable keys and saved sound settings'] } },
+      { h: { fr: 'Ma contribution', en: 'My contribution' }, bullets: {
+        fr: ['Menus et interface : menu principal, pause, HUD, écrans de victoire et de crédits', 'Cinématique de victoire et effets de lumière du décor', 'Conception des trois cartes avec Tiled : fosses praticables et nouvelles plateformes', 'Refactorisation du code de l’arène (suppression des doublons et du code mort)'],
+        en: ['Menus and interface: main menu, pause, HUD, victory and credits screens', 'Victory cinematic and lighting effects for the scenery', 'Designed the three maps with Tiled: walkable pits and new platforms', 'Refactored the arena code (removed duplicates and dead code)'] } },
+      { h: { fr: 'Architecture', en: 'Architecture' }, bullets: {
+        fr: ['Java 17 et libGDX (LWJGL3), build avec Gradle', 'Code organisé en couches : modèle, règles du jeu, vue et entrées clavier', '169 tests unitaires JUnit 5 sur les combattants, le combat et les règles des manches'],
+        en: ['Java 17 and libGDX (LWJGL3), built with Gradle', 'Layered code: model, game rules, view and keyboard input', '169 JUnit 5 unit tests covering fighters, combat and round rules'] } }
+    ],
+    skills: ['Java', 'libGDX', 'Gradle', 'JUnit 5', 'Tiled', { fr: 'Travail en équipe', en: 'Teamwork' }],
+    link: 'https://github.com/LadjiKARAMOKO22/T-JAV-501-2d-game'
   },
   {
     slug: 'plateforme-emploi',
@@ -217,7 +259,7 @@ const Projects = (function () {
   const UI = {
     fr: {
       all: 'Tous', sources: { epitech: 'Epitech', entreprise: 'Entreprise', perso: 'Perso' },
-      cats: { all: 'Tout', cloud: 'Cloud & DevOps', secu: 'Sécurité', web: 'Web & Backend' },
+      cats: { all: 'Tout', cloud: 'Cloud & DevOps', secu: 'Sécurité', web: 'Web & Backend', soft: 'Logiciel & Jeux' },
       empty: 'Aucune réalisation ne correspond à ces filtres pour l’instant.',
       back: 'Retour aux réalisations', skills: 'Compétences utilisées',
       github: 'Voir le code', private: 'Code source privé (dépôt Epitech)',
@@ -228,7 +270,7 @@ const Projects = (function () {
     },
     en: {
       all: 'All', sources: { epitech: 'Epitech', entreprise: 'Company', perso: 'Personal' },
-      cats: { all: 'All', cloud: 'Cloud & DevOps', secu: 'Security', web: 'Web & Backend' },
+      cats: { all: 'All', cloud: 'Cloud & DevOps', secu: 'Security', web: 'Web & Backend', soft: 'Software & Games' },
       empty: 'No project matches these filters yet.',
       back: 'Back to projects', skills: 'Skills used',
       github: 'View the code', private: 'Private source code (Epitech repository)',
@@ -252,7 +294,7 @@ const Projects = (function () {
 
   function thumb(p, cls) {
     return p.image
-      ? `<div class="${cls}"><img src="${esc(p.image)}" alt="${esc(L(p.title))}" loading="lazy" decoding="async"></div>`
+      ? `<div class="${cls}"><img src="${esc(p.image)}" alt="${esc(L(p.title))}" loading="lazy" decoding="async"${p.focus ? ` style="object-position:${esc(p.focus)}"` : ''}></div>`
       : `<div class="${cls} is-icon" style="--c1:${p.c1};--c2:${p.c2}"><i class="${p.icon}" aria-hidden="true"></i></div>`;
   }
   const badge = p => `<span class="src-badge src-${p.source}">${esc(ui().sources[p.source])}</span>`;
@@ -262,7 +304,7 @@ const Projects = (function () {
     const t = ui();
     filterSrc.innerHTML = ['all', 'epitech', 'entreprise', 'perso'].map(v =>
       `<button type="button" class="filter f-${v}${source === v ? ' on' : ''}" aria-pressed="${source === v}" data-source="${v}">${esc(v === 'all' ? t.all : t.sources[v])}</button>`).join('');
-    filterCat.innerHTML = ['all', 'cloud', 'secu', 'web'].map(v =>
+    filterCat.innerHTML = ['all', 'cloud', 'secu', 'web', 'soft'].map(v =>
       `<button type="button" class="filter sm${cat === v ? ' on' : ''}" aria-pressed="${cat === v}" data-cat="${v}">${esc(t.cats[v])}</button>`).join('');
   }
 
@@ -311,7 +353,7 @@ const Projects = (function () {
             <p class="pd-intro">${esc(L(p.intro))}</p>
             ${sections}
             <h3>${esc(t.skills)}</h3>
-            <div class="chips">${p.skills.map(s => `<span class="chip">${esc(s)}</span>`).join('')}</div>
+            <div class="chips">${p.skills.map(s => `<span class="chip">${esc(L(s))}</span>`).join('')}</div>
           </div>
           <a class="pd-next" href="#projets/${next.slug}"><small>${esc(t.next)}</small><span>${esc(L(next.title))} →</span></a>
         </div>
