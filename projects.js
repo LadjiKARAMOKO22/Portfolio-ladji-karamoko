@@ -274,23 +274,36 @@ const PROJECTS = [
     slug: 'scripts-python',
     cat: 'cloud', source: 'perso',
     icon: 'fa-brands fa-python', c1: '#3776AB', c2: '#1f4566',
-    date: { fr: 'Projet personnel', en: 'Personal project' },
-    title: { fr: 'Scripts Python & automatisation', en: 'Python scripts & automation' },
+    image: 'image/projets/netops-ping.webp',
+    focus: 'left top',
+    gallery: [
+      'image/projets/netops-ping.webp',
+      'image/projets/netops-update.webp',
+      'image/projets/netops-check-disk.webp',
+      'image/projets/netops-playbooks.webp',
+      'image/projets/netops-historique.webp',
+      'image/projets/netops-inventaire.webp'
+    ],
+    date: { fr: 'Avr. - Juin 2026 · projet personnel', en: 'Apr. - June 2026 · personal project' },
+    title: { fr: 'NetOps Dashboard : automatisation avec Python et Ansible', en: 'NetOps Dashboard: automation with Python and Ansible' },
     excerpt: {
-      fr: 'Scripts de traitement de données et d’interfaçage avec des bases de données.',
-      en: 'Data processing scripts and database integration.'
+      fr: 'Tableau de bord web pour lancer des playbooks Ansible sur tout un parc de machines en un clic, avec les logs en temps réel. Backend Python (Flask).',
+      en: 'Web dashboard to run Ansible playbooks across a whole fleet of machines in one click, with real-time logs. Python (Flask) backend.'
     },
     intro: {
-      fr: 'Projet personnel pour automatiser des traitements de données répétitifs.',
-      en: 'Personal project to automate repetitive data processing.'
+      fr: 'Projet personnel : au lieu de se connecter à chaque serveur un par un pour le vérifier ou le mettre à jour, on choisit une action dans le navigateur et Ansible l’exécute sur toutes les machines en même temps.',
+      en: 'Personal project: instead of logging into each server one by one to check or update it, you pick an action in the browser and Ansible runs it on every machine at once.'
     },
     sections: [
-      { h: { fr: 'Objectif', en: 'Goal' }, text: {
-        fr: 'Automatiser des traitements de données répétitifs et les relier à des bases de données.',
-        en: 'Automate repetitive data processing and connect it to databases.' } }
+      { h: { fr: 'Ce que j’ai fait', en: 'What I did' }, bullets: {
+        fr: ['Backend Python avec Flask : API REST (playbooks, inventaire, lancement, historique)', 'Exécution d’ansible-playbook en tâche de fond et envoi de chaque ligne de log au navigateur en direct (Flask-SocketIO)', '4 playbooks Ansible : test de connectivité, mise à jour des paquets, contrôle de l’espace disque, déploiement de Nginx', 'Inventaire par groupes (serveurs web, bases de données, supervision)', 'Interface web en HTML, CSS et JavaScript avec 4 onglets', 'Conteneurisation avec Docker et Docker Compose, et pipeline GitHub Actions (lint Python et Ansible, tests)'],
+        en: ['Python backend with Flask: REST API (playbooks, inventory, runs, history)', 'Runs ansible-playbook in the background and streams every log line to the browser live (Flask-SocketIO)', '4 Ansible playbooks: connectivity test, package updates, disk space check, Nginx deployment', 'Inventory organized in groups (web servers, databases, monitoring)', 'HTML, CSS and JavaScript web UI with 4 tabs', 'Containerized with Docker and Docker Compose, plus a GitHub Actions pipeline (Python and Ansible lint, tests)'] } },
+      { h: { fr: 'Ce que j’ai appris', en: 'What I learned' }, text: {
+        fr: 'Relier un outil en ligne de commande comme Ansible à une interface web : lancer un processus depuis Python, lire sa sortie au fil de l’eau et la transmettre en temps réel.',
+        en: 'Connecting a command-line tool like Ansible to a web interface: starting a process from Python, reading its output as it comes and streaming it in real time.' } }
     ],
-    skills: ['Python', 'SQL'],
-    link: 'https://github.com/LadjiKARAMOKO22'
+    skills: ['Python', 'Flask', 'Ansible', 'WebSocket', 'Docker', 'GitHub Actions'],
+    link: 'https://github.com/LadjiKARAMOKO22/netops-dashboard'
   }
 ];
 
