@@ -94,25 +94,29 @@ const PROJECTS = [
     slug: 'chat-temps-reel',
     cat: 'web', source: 'epitech',
     icon: 'fa-solid fa-comments', c1: '#2a9d8f', c2: '#1a5f57',
-    date: { fr: 'Janv. - Mars 2026 · 3 mois', en: 'Jan. - Mar. 2026 · 3 months' },
-    title: { fr: 'Application de chat temps réel', en: 'Real-time chat application' },
+    image: 'image/projets/chat-websocket.webp',
+    focus: 'left top',
+    gallery: ['image/projets/chat-websocket.webp', 'image/projets/chat-mongodb.webp', 'image/projets/chat-serveur.webp'],
+    date: { fr: 'Janv. - Mars 2026 · 3 mois · équipe', en: 'Jan. - Mar. 2026 · 3 months · team project' },
+    title: { fr: 'Serveur de chat temps réel en Rust', en: 'Real-time chat server in Rust' },
     excerpt: {
-      fr: 'Architecture backend d’une messagerie instantanée : WebSocket, statuts en ligne / hors ligne, indicateur « en train d’écrire ».',
-      en: 'Backend architecture of an instant messaging app: WebSocket, online / offline status, "is typing" indicator.'
+      fr: 'Backend d’une messagerie instantanée en Rust : diffusion en temps réel par WebSocket, indicateur « en train d’écrire », messages enregistrés dans MongoDB.',
+      en: 'Backend of an instant messaging app in Rust: real-time broadcasting over WebSocket, "is typing" indicator, messages stored in MongoDB.'
     },
     intro: {
-      fr: 'Projet Epitech de trois mois : concevoir l’architecture backend d’une messagerie instantanée avec des échanges en temps réel.',
-      en: 'Three-month Epitech project: design the backend architecture of an instant messaging app with real-time exchanges.'
+      fr: 'Projet Epitech en équipe : construire le serveur d’une messagerie organisée en serveurs et salons, avec une API REST et des échanges en temps réel. J’ai pris en charge toute la partie temps réel et la persistance des messages.',
+      en: 'Epitech team project: build the server of a messaging app organized into servers and channels, with a REST API and real-time exchanges. I handled the whole real-time part and message persistence.'
     },
     sections: [
-      { h: { fr: 'Ce que j’ai fait', en: 'What I did' }, bullets: {
-        fr: ['Flux de communication temps réel avec WebSocket', 'Messagerie instantanée, statuts online / offline, indicateur « en train d’écrire »', 'Stockage des données avec MongoDB et PostgreSQL'],
-        en: ['Real-time communication flows with WebSocket', 'Instant messaging, online / offline status, "is typing" indicator', 'Data storage with MongoDB and PostgreSQL'] } },
+      { h: { fr: 'Ma contribution', en: 'My contribution' }, bullets: {
+        fr: ['Route WebSocket avec Axum : chaque client reçoit les événements via un canal de diffusion Tokio (broadcast)', 'Événements temps réel : new_message, user_typing, user_online et user_offline', 'Enregistrement des messages dans MongoDB à leur envoi', 'API REST des messages : historique par salon, envoi et suppression logique (le message est masqué mais conservé en base)'],
+        en: ['WebSocket route with Axum: every client receives events through a Tokio broadcast channel', 'Real-time events: new_message, user_typing, user_online and user_offline', 'Messages stored in MongoDB as they are sent', 'Messages REST API: history per channel, sending and soft delete (the message is hidden but kept in the database)'] } },
       { h: { fr: 'Ce que j’ai appris', en: 'What I learned' }, text: {
-        fr: 'La communication en temps réel et l’utilisation de plusieurs bases de données dans une même application.',
-        en: 'Real-time communication and working with several databases in the same application.' } }
+        fr: 'Rust m’a obligé à réfléchir au partage de l’état entre des tâches asynchrones (Arc, Mutex, canaux Tokio). J’ai aussi appris à faire tenir ensemble un flux temps réel et une base de données sans bloquer les autres clients.',
+        en: 'Rust made me think carefully about sharing state between asynchronous tasks (Arc, Mutex, Tokio channels). I also learned to combine a real-time stream with a database without blocking the other clients.' } }
     ],
-    skills: ['WebSocket', 'MongoDB', 'PostgreSQL', 'JavaScript']
+    skills: ['Rust', 'Axum', 'Tokio', 'WebSocket', 'MongoDB', { fr: 'API REST', en: 'REST API' }],
+    link: 'https://github.com/LadjiKARAMOKO22/T-JSF-600-rust'
   },
   {
     slug: 'throne-rush',
