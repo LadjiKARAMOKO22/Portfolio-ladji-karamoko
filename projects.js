@@ -94,28 +94,39 @@ const PROJECTS = [
     slug: 'chat-temps-reel',
     cat: 'web', source: 'epitech',
     icon: 'fa-solid fa-comments', c1: '#2a9d8f', c2: '#1a5f57',
-    image: 'image/projets/chat-websocket.webp',
-    focus: 'left top',
-    gallery: ['image/projets/chat-websocket.webp', 'image/projets/chat-mongodb.webp', 'image/projets/chat-serveur.webp'],
-    date: { fr: 'Janv. - Mars 2026 · 3 mois · équipe', en: 'Jan. - Mar. 2026 · 3 months · team project' },
-    title: { fr: 'Serveur de chat temps réel en Rust', en: 'Real-time chat server in Rust' },
+    image: 'image/projets/chat-discussion.webp',
+    gallery: [
+      'image/projets/chat-discussion.webp',
+      'image/projets/chat-messages.webp',
+      'image/projets/chat-connexion.webp',
+      'image/projets/chat-inscription.webp',
+      'image/projets/chat-serveurs.webp',
+      'image/projets/chat-creer-serveur.webp',
+      'image/projets/chat-invitation.webp',
+      'image/projets/chat-rejoindre.webp'
+    ],
+    date: { fr: 'Janv. - Mars 2026 · 3 mois · équipe de 4', en: 'Jan. - Mar. 2026 · 3 months · team of 4' },
+    title: { fr: 'RTC : application de chat temps réel', en: 'RTC: real-time chat application' },
     excerpt: {
-      fr: 'Backend d’une messagerie instantanée en Rust : diffusion en temps réel par WebSocket, indicateur « en train d’écrire », messages enregistrés dans MongoDB.',
-      en: 'Backend of an instant messaging app in Rust: real-time broadcasting over WebSocket, "is typing" indicator, messages stored in MongoDB.'
+      fr: 'Messagerie façon Discord : serveurs, salons, invitations et messages instantanés. Backend Rust, front Next.js ; j’ai développé tout le temps réel en WebSocket.',
+      en: 'Discord-style messaging app: servers, channels, invitations and instant messages. Rust backend, Next.js frontend; I built the whole real-time layer over WebSocket.'
     },
     intro: {
-      fr: 'Projet Epitech en équipe : construire le serveur d’une messagerie organisée en serveurs et salons, avec une API REST et des échanges en temps réel. J’ai pris en charge toute la partie temps réel et la persistance des messages.',
-      en: 'Epitech team project: build the server of a messaging app organized into servers and channels, with a REST API and real-time exchanges. I handled the whole real-time part and message persistence.'
+      fr: 'Projet Epitech en équipe de quatre : une messagerie organisée en serveurs et salons, avec comptes utilisateurs, codes d’invitation, liste des membres en ligne et messages en temps réel. Backend en Rust (Axum), front en Next.js.',
+      en: 'Epitech project in a team of four: a messaging app organized into servers and channels, with user accounts, invite codes, an online members list and real-time messages. Rust backend (Axum), Next.js frontend.'
     },
     sections: [
-      { h: { fr: 'Ma contribution', en: 'My contribution' }, bullets: {
-        fr: ['Route WebSocket avec Axum : chaque client reçoit les événements via un canal de diffusion Tokio (broadcast)', 'Événements temps réel : new_message, user_typing, user_online et user_offline', 'Enregistrement des messages dans MongoDB à leur envoi', 'API REST des messages : historique par salon, envoi et suppression logique (le message est masqué mais conservé en base)'],
-        en: ['WebSocket route with Axum: every client receives events through a Tokio broadcast channel', 'Real-time events: new_message, user_typing, user_online and user_offline', 'Messages stored in MongoDB as they are sent', 'Messages REST API: history per channel, sending and soft delete (the message is hidden but kept in the database)'] } },
+      { h: { fr: 'Ma contribution : le temps réel', en: 'My contribution: real-time' }, bullets: {
+        fr: ['Connexion WebSocket côté serveur Rust (Axum + Tokio), avec diffusion de chaque événement à tous les clients', 'Événements new_message, user_typing (« … est en train d’écrire ») et user_online / user_offline (membres en ligne)', 'Enregistrement des messages dans MongoDB et API REST des messages : historique par salon, envoi, suppression logique', 'Résolution des conflits de fusion pour intégrer le WebSocket au reste du serveur'],
+        en: ['Server-side WebSocket connection in Rust (Axum + Tokio), broadcasting every event to all clients', 'new_message, user_typing ("… is typing") and user_online / user_offline (online members) events', 'Messages stored in MongoDB and a messages REST API: history per channel, sending, soft delete', 'Resolved merge conflicts to integrate the WebSocket into the rest of the server'] } },
+      { h: { fr: 'Architecture', en: 'Architecture' }, bullets: {
+        fr: ['Front Next.js / React / TypeScript, inspiré de Discord', 'Serveur Rust : API REST + WebSocket', 'PostgreSQL pour les comptes, serveurs, salons et membres ; MongoDB pour les messages', 'Authentification par JWT, mots de passe hachés avec Argon2'],
+        en: ['Discord-inspired Next.js / React / TypeScript frontend', 'Rust server: REST API + WebSocket', 'PostgreSQL for accounts, servers, channels and members; MongoDB for messages', 'JWT authentication, passwords hashed with Argon2'] } },
       { h: { fr: 'Ce que j’ai appris', en: 'What I learned' }, text: {
-        fr: 'Rust m’a obligé à réfléchir au partage de l’état entre des tâches asynchrones (Arc, Mutex, canaux Tokio). J’ai aussi appris à faire tenir ensemble un flux temps réel et une base de données sans bloquer les autres clients.',
-        en: 'Rust made me think carefully about sharing state between asynchronous tasks (Arc, Mutex, Tokio channels). I also learned to combine a real-time stream with a database without blocking the other clients.' } }
+        fr: 'Rust m’a obligé à réfléchir au partage de l’état entre des tâches asynchrones (Arc, Mutex, canaux Tokio). J’ai aussi appris à faire tenir ensemble un flux temps réel et une base de données, et à intégrer mon travail dans celui d’une équipe de quatre.',
+        en: 'Rust made me think carefully about sharing state between asynchronous tasks (Arc, Mutex, Tokio channels). I also learned to combine a real-time stream with a database, and to integrate my work with a team of four.' } }
     ],
-    skills: ['Rust', 'Axum', 'Tokio', 'WebSocket', 'MongoDB', { fr: 'API REST', en: 'REST API' }],
+    skills: ['Rust', 'Axum', 'WebSocket', 'MongoDB', 'PostgreSQL', 'Next.js', { fr: 'Travail en équipe', en: 'Teamwork' }],
     link: 'https://github.com/LadjiKARAMOKO22/T-JSF-600-rust'
   },
   {
