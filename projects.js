@@ -9,6 +9,37 @@
 
 const PROJECTS = [
   {
+    slug: 'popeye-docker',
+    cat: 'cloud', source: 'epitech',
+    icon: 'fa-brands fa-docker', c1: '#2496ED', c2: '#155a8f',
+    image: 'image/projets/popeye-resultats.webp',
+    gallery: [
+      'image/projets/popeye-resultats.webp',
+      'image/projets/popeye-vote.webp',
+      'image/projets/popeye-architecture.webp'
+    ],
+    date: { fr: 'Déc. 2026 · projet individuel', en: 'Dec. 2026 · solo project' },
+    title: { fr: 'Popeye : conteneuriser une application avec Docker', en: 'Popeye: containerizing an application with Docker' },
+    excerpt: {
+      fr: 'Une application de vote en 5 services (Python, Java, Node.js, Redis, PostgreSQL), conteneurisée et lancée en une commande avec Docker Compose.',
+      en: 'A 5-service voting application (Python, Java, Node.js, Redis, PostgreSQL), containerized and started with a single command using Docker Compose.'
+    },
+    intro: {
+      fr: 'Projet Epitech : l’application de vote était fournie, mon travail était de la conteneuriser. On vote sur une page, le vote passe par Redis puis PostgreSQL, et les résultats s’affichent en direct sur une autre page.',
+      en: 'Epitech project: the voting application was provided, and my job was to containerize it. You vote on one page, the vote goes through Redis then PostgreSQL, and the results appear live on another page.'
+    },
+    sections: [
+      { h: { fr: 'Ce que j’ai fait', en: 'What I did' }, bullets: {
+        fr: ['3 Dockerfiles, un par langage : Python (Gunicorn), Java (build Maven en plusieurs étapes, seul le .jar est gardé) et Node.js', 'Conteneurs lancés avec un utilisateur non root', 'Fichier compose.yaml qui décrit les 5 services, avec Redis 8 et PostgreSQL 18', 'Healthchecks : chaque service attend que Redis et PostgreSQL soient prêts avant de démarrer, et redémarre seul en cas de panne', 'Deux réseaux séparés : la base de données et la file Redis ne sont pas accessibles depuis l’extérieur', 'Mots de passe lus depuis un fichier .env, jamais enregistrés dans Git, et votes conservés dans un volume'],
+        en: ['3 Dockerfiles, one per language: Python (Gunicorn), Java (multi-stage Maven build, only the .jar is kept) and Node.js', 'Containers run as a non-root user', 'A compose.yaml file describing the 5 services, with Redis 8 and PostgreSQL 18', 'Healthchecks: each service waits for Redis and PostgreSQL to be ready before starting, and restarts on its own after a failure', 'Two separate networks: the database and the Redis queue are not reachable from outside', 'Passwords read from a .env file, never committed to Git, and votes kept in a volume'] } },
+      { h: { fr: 'Ce que j’ai appris', en: 'What I learned' }, text: {
+        fr: 'Avec Docker, une application faite de plusieurs langages se lance partout de la même façon, en une commande. J’ai aussi appris à faire démarrer les services dans le bon ordre et à protéger les données sensibles.',
+        en: 'With Docker, an application built in several languages starts the same way everywhere, with one command. I also learned to start services in the right order and to protect sensitive data.' } }
+    ],
+    skills: ['Docker', 'Docker Compose', 'Redis', 'PostgreSQL', 'Python', 'Java', 'Node.js'],
+    link: 'https://github.com/LadjiKARAMOKO22/T-DOP-501-popeye'
+  },
+  {
     slug: 'kubernetes-gke',
     cat: 'cloud', source: 'epitech',
     icon: 'fa-solid fa-dharmachakra', c1: '#326CE5', c2: '#1b3f8f',
