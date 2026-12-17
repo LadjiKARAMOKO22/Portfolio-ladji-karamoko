@@ -76,6 +76,7 @@ document.querySelectorAll('.tab').forEach(tab => {
     });
     document.getElementById('tab-etudes').hidden = tab.dataset.tab !== 'etudes';
     document.getElementById('tab-experiences').hidden = tab.dataset.tab !== 'experiences';
+    document.getElementById('tab-progression').hidden = tab.dataset.tab !== 'experiences';
   });
 });
 

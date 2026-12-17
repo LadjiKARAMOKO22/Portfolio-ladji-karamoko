@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="style.css?v=20261217r">
+  <link rel="stylesheet" href="style.css?v=20261217s">
 </head>
 <body>
 
@@ -271,62 +271,65 @@
           </div>
         </div>
 
-        <!---------------------- Ma progression : ce que j'ai appris au fil de l'année ---------------------->
-        <h3 class="subtitle" data-i18n="prog.title">Ma <span class="o">Progression</span></h3>
-        <p class="sublead" data-i18n="prog.lead">Ce que j'ai appris cette année, projet après projet.</p>
-        <div class="board">
-          <div class="line">
-            <div class="where">
-              <h4 data-i18n="prog.1.date">Nov. 2025</h4>
-              <span data-i18n="prog.1.proj">Plateforme d'offres d'emploi</span>
+        <!-- affichée uniquement avec l'onglet « Mes Expériences Professionnelles » -->
+        <div id="tab-progression" hidden>
+          <!---------------------- Ma progression : ce que j'ai appris au fil de l'année ---------------------->
+          <h3 class="subtitle" data-i18n="prog.title">Ma <span class="o">Progression</span></h3>
+          <p class="sublead" data-i18n="prog.lead">Ce que j'ai appris cette année, projet après projet.</p>
+          <div class="board">
+            <div class="line">
+              <div class="where">
+                <h4 data-i18n="prog.1.date">Nov. 2025</h4>
+                <span data-i18n="prog.1.proj">Plateforme d'offres d'emploi</span>
+              </div>
+              <div class="what">
+                <h4 data-i18n="prog.1.title">Du web au full stack</h4>
+                <p data-i18n="prog.1.desc">Mon premier projet mené de la conception à la mise en production : j'ai appris à structurer une application complète (base de données, comptes utilisateurs, tableau de bord).</p>
+              </div>
             </div>
-            <div class="what">
-              <h4 data-i18n="prog.1.title">Du web au full stack</h4>
-              <p data-i18n="prog.1.desc">Mon premier projet mené de la conception à la mise en production : j'ai appris à structurer une application complète (base de données, comptes utilisateurs, tableau de bord).</p>
+            <div class="line">
+              <div class="where">
+                <h4 data-i18n="prog.2.date">Janv. - Mars 2026</h4>
+                <span data-i18n="prog.2.proj">Application de chat temps réel</span>
+              </div>
+              <div class="what">
+                <h4 data-i18n="prog.2.title">Le backend et le temps réel</h4>
+                <p data-i18n="prog.2.desc">J'ai découvert la communication en temps réel avec <strong>WebSocket</strong> et l'utilisation de plusieurs bases de données (MongoDB, PostgreSQL).</p>
+              </div>
             </div>
-          </div>
-          <div class="line">
-            <div class="where">
-              <h4 data-i18n="prog.2.date">Janv. - Mars 2026</h4>
-              <span data-i18n="prog.2.proj">Application de chat temps réel</span>
+            <div class="line">
+              <div class="where">
+                <h4 data-i18n="prog.3.date">Juin 2026</h4>
+                <span data-i18n="prog.3.proj">Orchestration de conteneurs</span>
+              </div>
+              <div class="what">
+                <h4 data-i18n="prog.3.title">Le passage au cloud</h4>
+                <p data-i18n="prog.3.desc">Déployer 5 services sur un cluster <strong>Kubernetes (GKE)</strong> m'a appris à raisonner en infrastructure : routage du trafic avec Traefik, supervision avec cAdvisor.</p>
+              </div>
             </div>
-            <div class="what">
-              <h4 data-i18n="prog.2.title">Le backend et le temps réel</h4>
-              <p data-i18n="prog.2.desc">J'ai découvert la communication en temps réel avec <strong>WebSocket</strong> et l'utilisation de plusieurs bases de données (MongoDB, PostgreSQL).</p>
+            <div class="line">
+              <div class="where">
+                <h4 data-i18n="prog.4.date">Août 2026</h4>
+                <span data-i18n="prog.4.proj">Audit de sécurité offensive</span>
+              </div>
+              <div class="what">
+                <h4 data-i18n="prog.4.title">La sécurité côté attaquant</h4>
+                <p data-i18n="prog.4.desc">Exploiter des failles (SUID, cron, injection de commande) m'a montré l'importance de sécuriser chaque couche d'un système.</p>
+              </div>
             </div>
-          </div>
-          <div class="line">
-            <div class="where">
-              <h4 data-i18n="prog.3.date">Juin 2026</h4>
-              <span data-i18n="prog.3.proj">Orchestration de conteneurs</span>
-            </div>
-            <div class="what">
-              <h4 data-i18n="prog.3.title">Le passage au cloud</h4>
-              <p data-i18n="prog.3.desc">Déployer 5 services sur un cluster <strong>Kubernetes (GKE)</strong> m'a appris à raisonner en infrastructure : routage du trafic avec Traefik, supervision avec cAdvisor.</p>
-            </div>
-          </div>
-          <div class="line">
-            <div class="where">
-              <h4 data-i18n="prog.4.date">Août 2026</h4>
-              <span data-i18n="prog.4.proj">Audit de sécurité offensive</span>
-            </div>
-            <div class="what">
-              <h4 data-i18n="prog.4.title">La sécurité côté attaquant</h4>
-              <p data-i18n="prog.4.desc">Exploiter des failles (SUID, cron, injection de commande) m'a montré l'importance de sécuriser chaque couche d'un système.</p>
-            </div>
-          </div>
-          <div class="line">
-            <div class="where">
-              <h4 data-i18n="prog.5.date">Et ensuite</h4>
-              <span data-i18n="prog.5.proj">Objectifs pour l'alternance</span>
-            </div>
-            <div class="what">
-              <h4 data-i18n="prog.5.title">Mes prochaines étapes</h4>
-              <ul data-i18n="prog.5.list">
-                <li>Me spécialiser sur les infrastructures réseau et leur automatisation</li>
-                <li>Approfondir l'automatisation : Terraform, Ansible et pipelines CI/CD</li>
-                <li>Progresser en anglais technique (niveau A2 aujourd'hui)</li>
-              </ul>
+            <div class="line">
+              <div class="where">
+                <h4 data-i18n="prog.5.date">Et ensuite</h4>
+                <span data-i18n="prog.5.proj">Objectifs pour l'alternance</span>
+              </div>
+              <div class="what">
+                <h4 data-i18n="prog.5.title">Mes prochaines étapes</h4>
+                <ul data-i18n="prog.5.list">
+                  <li>Me spécialiser sur les infrastructures réseau et leur automatisation</li>
+                  <li>Approfondir l'automatisation : Terraform, Ansible et pipelines CI/CD</li>
+                  <li>Progresser en anglais technique (niveau A2 aujourd'hui)</li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
@@ -597,8 +600,8 @@
     <a href="#confidentialite" data-i18n="footer.privacy">Politique de confidentialité</a>
   </footer>
 
-  <script src="i18n.js?v=20261217r"></script>
-  <script src="projects.js?v=20261217r"></script>
-  <script src="javascript.js?v=20261217r"></script>
+  <script src="i18n.js?v=20261217s"></script>
+  <script src="projects.js?v=20261217s"></script>
+  <script src="javascript.js?v=20261217s"></script>
 </body>
 </html>
