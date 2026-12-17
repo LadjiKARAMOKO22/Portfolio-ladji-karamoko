@@ -236,25 +236,39 @@ const PROJECTS = [
   },
   {
     slug: 'pipeline-jenkins',
-    cat: 'cloud', source: 'perso',
+    cat: 'cloud', source: 'epitech',
     icon: 'fa-brands fa-jenkins', c1: '#F28B0C', c2: '#a6520a',
-    date: { fr: 'Projet personnel', en: 'Personal project' },
-    title: { fr: 'Pipeline CI/CD Docker & Jenkins', en: 'Docker & Jenkins CI/CD pipeline' },
+    image: 'image/projets/jenkins-seed-console.webp',
+    focus: 'left top',
+    gallery: [
+      'image/projets/jenkins-tableau-de-bord.webp',
+      'image/projets/jenkins-dossier-tools.webp',
+      'image/projets/jenkins-seed-parametres.webp',
+      'image/projets/jenkins-seed-console.webp',
+      'image/projets/jenkins-job-genere.webp',
+      'image/projets/jenkins-clone-console.webp',
+      'image/projets/jenkins-roles.webp',
+      'image/projets/jenkins-connexion.webp'
+    ],
+    date: { fr: 'Déc. 2025 · 1 semaine · binôme', en: 'Dec. 2025 · 1 week · pair project' },
+    title: { fr: 'My Marvin : Jenkins configuré par le code', en: 'My Marvin: Jenkins configured as code' },
     excerpt: {
-      fr: 'Chaîne d’intégration et de déploiement continus sur Ubuntu (WSL) pour automatiser la construction et le déploiement d’applications conteneurisées.',
-      en: 'Continuous integration and deployment pipeline on Ubuntu (WSL) to automate the build and deployment of containerized applications.'
+      fr: 'Une instance Jenkins prête à l’emploi, entièrement décrite par des fichiers : image Docker, comptes et rôles en YAML, jobs générés par Job DSL.',
+      en: 'A ready-to-use Jenkins instance, fully described in files: Docker image, users and roles in YAML, jobs generated with Job DSL.'
     },
     intro: {
-      fr: 'Projet personnel pour pratiquer l’intégration et le déploiement continus en dehors des projets d’école.',
-      en: 'Personal project to practice continuous integration and deployment outside of school projects.'
+      fr: 'Projet Epitech en binôme : recréer « Marvin », le Jenkins qui teste les projets des étudiants, sans aucun clic dans l’interface. Tout est décrit par le code et l’instance démarre déjà configurée.',
+      en: 'Epitech pair project: rebuild "Marvin", the Jenkins server that tests students’ projects, without a single click in the UI. Everything is described as code and the instance starts fully configured.'
     },
     sections: [
-      { h: { fr: 'Objectif', en: 'Goal' }, text: {
-        fr: 'Automatiser la construction et le déploiement d’applications conteneurisées avec Docker et Jenkins, sur Ubuntu (WSL).',
-        en: 'Automate the build and deployment of containerized applications with Docker and Jenkins, on Ubuntu (WSL).' } }
+      { h: { fr: 'Ce que j’ai fait', en: 'What I did' }, bullets: {
+        fr: ['Image Docker basée sur Jenkins 2.528 avec les plugins installés automatiquement et l’assistant de démarrage désactivé', 'Lancement avec Docker Compose : ports, volume persistant, mots de passe injectés depuis un fichier .env', 'Configuration as Code (JCasC) : message d’accueil, 4 comptes et 4 rôles aux droits précis (admin, ape, gorilla, assist)', 'Job DSL : un dossier Tools avec un job de clonage et un job SEED qui génère, pour n’importe quel dépôt GitHub, un job qui surveille la branche main et lance make, make tests_run et make clean'],
+        en: ['Docker image based on Jenkins 2.528 with plugins installed automatically and the setup wizard disabled', 'Started with Docker Compose: ports, persistent volume, passwords injected from a .env file', 'Configuration as Code (JCasC): welcome message, 4 users and 4 roles with precise permissions (admin, ape, gorilla, assist)', 'Job DSL: a Tools folder with a clone job and a SEED job that generates, for any GitHub repository, a job that watches the main branch and runs make, make tests_run and make clean'] } },
+      { h: { fr: 'Ce que j’ai appris', en: 'What I learned' }, text: {
+        fr: 'Décrire un serveur par des fichiers le rend reproductible : on le détruit, on le relance, il revient à l’identique. C’est l’approche Infrastructure as Code que je veux appliquer en entreprise.',
+        en: 'Describing a server in files makes it reproducible: destroy it, start it again and it comes back identical. That is the Infrastructure as Code approach I want to apply at work.' } }
     ],
-    skills: ['Docker', 'Jenkins', 'Ubuntu', 'WSL'],
-    link: 'https://github.com/LadjiKARAMOKO22'
+    skills: ['Jenkins', 'Docker', 'Docker Compose', 'JCasC (YAML)', 'Job DSL (Groovy)', 'CI/CD']
   },
   {
     slug: 'scripts-python',
