@@ -30,6 +30,31 @@ function showPage(id) {
 window.addEventListener('hashchange', () => showPage(location.hash.slice(1)));
 showPage(location.hash.slice(1) || 'accueil');
 
+// ===================== ÉCRAN D'INTRO =====================
+// À l'arrivée sur l'accueil (sans lien direct vers une autre page), la phrase d'accroche
+// s'affiche en plein écran, puis s'efface seule après 4,5 s ou au clic / à la touche Échap.
+(() => {
+  const intro = document.getElementById('intro');
+  if (!intro || location.hash.slice(1)) return;
+  intro.hidden = false;
+  document.body.style.overflow = 'hidden';
+  let done = false;
+  const close = () => {
+    if (done) return;
+    done = true;
+    intro.classList.add('out');
+    document.body.style.overflow = '';
+    document.removeEventListener('keydown', onKey);
+    setTimeout(() => { intro.hidden = true; }, 600);
+  };
+  const onKey = e => { if (e.key === 'Escape') close(); };
+  document.addEventListener('keydown', onKey);
+  intro.querySelectorAll('[data-intro-close]').forEach(el => el.addEventListener('click', close));
+  intro.querySelector('.btn').focus({ preventScroll: true });
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduced) setTimeout(close, 4500);
+})();
+
 // « Engagez-moi » : ouvre la page Contact directement sur le formulaire
 // (écoute au niveau du document : marche aussi pour les boutons créés par projects.js)
 document.addEventListener('click', e => {

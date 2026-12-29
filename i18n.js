@@ -21,6 +21,7 @@ const EN = {
             I want to specialize in <strong>network infrastructure and its automation</strong>.`,
   'home.pitch': '“An application that goes down means customers who leave. <span class="o">I am learning to keep that from happening.</span>”',
   'home.pitch.cta': 'See how I do it →',
+  'intro.skip': 'Enter the site ›',
   'home.months': '33 months',
   'home.from': 'work-study program<br>from January 2027',
   'cta.cv': 'My resume ↗',
