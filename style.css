@@ -74,6 +74,11 @@ h3{font:700 20px/1.3 var(--f-display);margin:0}
 .hero h1{animation:up .8s .12s ease both}
 .hero .typed{animation:up .8s .24s ease both}
 .hero .quote{animation:up .8s .5s ease both}
+.hero .pitch{animation:up .8s .34s ease both}
+.hero .pitch-cta{animation:up .8s .42s ease both}
+.pitch{font:600 clamp(16px,1.9vw,20px)/1.45 var(--f-display);color:var(--soft);max-width:44ch;margin:14px auto 16px;text-wrap:balance}
+.pitch .o{color:var(--orange)}
+.pitch-cta{box-shadow:0 8px 24px rgba(242,139,12,.3)}
 .hero .stat{animation:up .8s .6s ease both}
 .hero .arc{animation:rise 1s .3s cubic-bezier(.2,.8,.2,1) both}
 .arc::before{animation:glow 5s ease-in-out infinite}

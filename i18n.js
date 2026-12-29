@@ -19,6 +19,8 @@ const EN = {
   'home.title': 'I am <span class="o">Ladji Karamoko</span>, Cloud / DevOps engineering apprentice',
   'home.quote': `<strong>Cloud / DevOps engineering apprentice</strong>, studying for an <strong>MSc in Cloud</strong> at Epitech Paris.
             I want to specialize in <strong>network infrastructure and its automation</strong>.`,
+  'home.pitch': '“An application that goes down means customers who leave. <span class="o">I am learning to keep that from happening.</span>”',
+  'home.pitch.cta': 'See how I do it →',
   'home.months': '33 months',
   'home.from': 'work-study program<br>from January 2027',
   'cta.cv': 'My resume ↗',
