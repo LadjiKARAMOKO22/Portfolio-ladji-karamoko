@@ -76,22 +76,6 @@ burger.addEventListener('click', () => {
   mnav.hidden = open;
 });
 
-// ===================== EFFET DE FRAPPE =====================
-(function () {
-  const el = document.getElementById('tw');
-  const words = ['kubectl apply -f portfolio.yaml', 'docker compose up -d', 'ansible-playbook deploy.yml', 'terraform apply', 'git push origin main', 'nmap -sV cible.local'];
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = words[0]; return; }
-  let w = 0, i = 0, del = false;
-  (function tick() {
-    const cur = words[w];
-    el.textContent = cur.slice(0, i);
-    if (!del && i < cur.length) { i++; setTimeout(tick, 55); }
-    else if (!del) { del = true; setTimeout(tick, 1600); }
-    else if (i > 0) { i--; setTimeout(tick, 25); }
-    else { del = false; w = (w + 1) % words.length; setTimeout(tick, 300); }
-  })();
-})();
-
 // ===================== ONGLETS « MON PARCOURS » =====================
 document.querySelectorAll('.tab').forEach(tab => {
   tab.addEventListener('click', () => {
